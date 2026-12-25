@@ -1,5 +1,9 @@
 # Changes
 
+## Additional film
+
+- Added [the full study with an instrumental score](README.md#rigging-gallery) and a [separate checksum](docs/Warrior-Scored.sha256). The original silent exports remain available.
+
 ## v0.1.0
 
 - Packaged the reusable [Blender skill](skills/conceptual-smooth-rigging/SKILL.md), [prompt library](prompt.md) and [assistant setup guides](adapters/README.md).

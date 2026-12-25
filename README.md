@@ -20,6 +20,8 @@ Choose `conceptual-smooth-rigging` and your agent. Open a new chat in that proje
 
 ## Rigging gallery
 
+**[Watch the full film with music · 3:42](https://v3b.fal.media/files/b/0ab7e420/wo_JIgFxmA7wCIUhKou6A_Warrior-Scored.mp4)** · [Download the scored MP4](https://github.com/gokayfem/conceptual-smooth-rigging/releases/download/v0.1.0/Warrior-Scored.mp4)
+
 Click a study to open its guide, correction code or scene. These excerpts come from one performance.
 
 | | | |
@@ -66,9 +68,9 @@ Pick a task, paste the prompt and replace the bracketed details. The [general br
 2. Jump to frame **1241**, then **2241**. Orbit the character while paused. Watch what the knee hides as you look along the thigh. Play the surrounding frames to see the hip crease under load.
 3. [Run a three-pose check](docs/first-check.md) or [rebuild from the earlier rig](examples/orc/README.md). The rebuild uses corrections fitted to this character and performance.
 
-[Download the full study · 3:42](https://github.com/gokayfem/conceptual-smooth-rigging/releases/download/v0.1.0/Warrior.mp4) · [Uninterrupted parkour · 0:40](https://github.com/gokayfem/conceptual-smooth-rigging/releases/download/v0.1.0/Action.mp4) · [Before and after · 0:28](https://github.com/gokayfem/conceptual-smooth-rigging/releases/download/v0.1.0/Comparison.mp4)
+[Silent full study · 3:42](https://github.com/gokayfem/conceptual-smooth-rigging/releases/download/v0.1.0/Warrior.mp4) · [Uninterrupted parkour · 0:40](https://github.com/gokayfem/conceptual-smooth-rigging/releases/download/v0.1.0/Action.mp4) · [Before and after · 0:28](https://github.com/gokayfem/conceptual-smooth-rigging/releases/download/v0.1.0/Comparison.mp4)
 
-The films are silent, text-free 1080p60. The scene includes the 40-second action and its original audio strip. The film edit and overlays were made separately. Some hip armor still bends into the crease, and some underarm surfaces intersect. See the [measurements and remaining defects](docs/review/Review.md).
+All films are text-free 1080p60. The [scored version](#rigging-gallery) adds instrumental music to the full study. The three downloads above are silent. The scene includes the 40-second action and its original audio strip. The film edit and overlays were made separately. Some hip armor still bends into the crease, and some underarm surfaces intersect. See the [measurements and remaining defects](docs/review/Review.md).
 
 ## Inside the library
 
