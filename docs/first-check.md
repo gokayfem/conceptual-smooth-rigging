@@ -6,12 +6,13 @@ This walkthrough takes three poses from the orc run. It reads the scene and writ
 
 You need the full checkout, the revised Blender file and Blender 5.2.2. The checkout contains the script. Blender supplies its Python and NumPy.
 
-With GitHub CLI signed in, run the commands below. If you already cloned the repository, open a terminal at its root and skip the first two lines.
+With Git and curl installed, run the commands below. No GitHub account is required. If you already cloned the repository, open a terminal at its root and skip the first two lines.
 
 ```sh
-gh repo clone gokayfem/conceptual-smooth-rigging
+git clone https://github.com/gokayfem/conceptual-smooth-rigging.git
 cd conceptual-smooth-rigging
-gh release download v0.1.0 -p Warrior.blend -D downloads
+mkdir -p downloads
+curl -fL https://github.com/gokayfem/conceptual-smooth-rigging/releases/download/v0.1.0/Warrior.blend -o downloads/Warrior.blend
 ```
 
 You can also download [Warrior.blend](https://github.com/gokayfem/conceptual-smooth-rigging/releases/download/v0.1.0/Warrior.blend) in a browser and place it in a folder called `downloads` in the checkout.

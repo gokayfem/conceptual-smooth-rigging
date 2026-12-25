@@ -2,16 +2,16 @@
 
 Choose **one** route below. The [skill](../skills/conceptual-smooth-rigging/SKILL.md) contains the workflow. The [brief and examples](../prompt.md) tell the assistant what you want it to make or fix.
 
-## Get a private checkout
+## Clone the library
 
-Use a GitHub account with repository access. In a terminal with GitHub CLI authenticated, run the following outside your animation project.
+Run these commands outside your animation project. You can clone the public repository without signing in.
 
 ```sh
-gh repo clone gokayfem/conceptual-smooth-rigging
+git clone https://github.com/gokayfem/conceptual-smooth-rigging.git
 export CSR="$PWD/conceptual-smooth-rigging"
 ```
 
-If you already have a checkout, set `CSR` to its absolute path. Run the installation commands from your animation project in the same terminal. Keep the checkout and any copied files private. Review the scripts before allowing execution. A local installation can still send context to your assistant provider under your account settings.
+If you already have a checkout, set `CSR` to its absolute path. Run the installation commands from your animation project in the same terminal. Keep private scene files and client assets out of the checkout. Review the scripts before allowing execution. A local installation can still send context to your assistant provider under your account settings.
 
 ## Agents with skill support
 

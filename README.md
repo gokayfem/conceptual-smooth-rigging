@@ -4,7 +4,7 @@
 
 Use this skill to **create a scene from a brief, turn a reference into editable motion, or repair a rig that loses its shape**. It guides your agent through character modeling, movement, contact with scenery and checks across the whole action.
 
-Run this in your animation project with Node.js 22.20+ and Git access to this private repository.
+Run this in your animation project with Node.js 22.20+ and Git installed. No GitHub sign-in is required.
 
 ```bash
 npx skills add gokayfem/conceptual-smooth-rigging
@@ -39,10 +39,10 @@ The installer copies the skill, its guides and tools. To create or modify a Blen
 - **Claude Code, Copilot and Gemini CLI** have [setup instructions and rules](adapters/README.md). The same guide includes templates for chat tools.
 - **Manual installation** uses the [skill ZIP](https://github.com/gokayfem/conceptual-smooth-rigging/releases/download/v0.1.0/conceptual-smooth-rigging.zip). For Codex, extract it into your project's `.agents/skills/` so the file is at `.agents/skills/conceptual-smooth-rigging/SKILL.md`. Keep its sibling folders.
 
-If Git cannot access the private repo, sign in with `gh auth login` using an account with access. From your animation project, clone the library into a sibling folder and install from that copy.
+To browse the examples and install from a local copy, clone the library into a sibling folder from your animation project.
 
 ```bash
-gh repo clone gokayfem/conceptual-smooth-rigging ../rigging-library
+git clone https://github.com/gokayfem/conceptual-smooth-rigging.git ../rigging-library
 npx skills add ../rigging-library
 ```
 
