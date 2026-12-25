@@ -1,0 +1,9 @@
+---
+description: Design or repair Blender animation and review joint shape, movement and contact with the set.
+globs: "**/rigging/**,**/animation/**,**/blender/**,**/*rig*.py,**/*.blend"
+alwaysApply: false
+---
+
+Read the installed conceptual-smooth-rigging skill or open `skills/conceptual-smooth-rigging/SKILL.md` in the supplied checkout. Choose the references for the requested task.
+
+Keep the source scene intact. Match the failing frame and camera before editing. Check motion through contact, both sides of the body and the same pose from a second angle. On a new scene, prove the hardest interaction at delivery quality first. Report what was measured, what was inferred and where problems remain.

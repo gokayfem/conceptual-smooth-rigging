@@ -1,0 +1,847 @@
+{
+  "method": "Full 2400-frame relative-to-parent rotation, using evaluated pose times inverse bind. Numbers are [maximum, one-based ending pose]. Step is angular travel in degrees over 1/60s. Accel is change of rotation vector step per frame. Roll is absolute shortest axial twist around bone rest axis, excluding near-ambiguous quaternion projections below 0.18. Includes helper bones. Limits depend on the joint. Integer samples do not exclude between-frame spikes.",
+  "previous": {
+    "Pelvis": {
+      "step": [
+        7.906,
+        1637
+      ],
+      "accel": [
+        2.084,
+        1000
+      ],
+      "roll": [
+        179.684,
+        1624
+      ],
+      "excluded": 6
+    },
+    "Lumbar": {
+      "step": [
+        3.431,
+        2176
+      ],
+      "accel": [
+        1.202,
+        999
+      ],
+      "roll": [
+        25.945,
+        675
+      ],
+      "excluded": 0
+    },
+    "Chest": {
+      "step": [
+        2.42,
+        1165
+      ],
+      "accel": [
+        0.519,
+        1952
+      ],
+      "roll": [
+        18.749,
+        674
+      ],
+      "excluded": 0
+    },
+    "Neck": {
+      "step": [
+        2.272,
+        1646
+      ],
+      "accel": [
+        0.592,
+        2002
+      ],
+      "roll": [
+        19.25,
+        1383
+      ],
+      "excluded": 0
+    },
+    "Head": {
+      "step": [
+        3.534,
+        301
+      ],
+      "accel": [
+        0.829,
+        299
+      ],
+      "roll": [
+        29.223,
+        1382
+      ],
+      "excluded": 0
+    },
+    "Mandible": {
+      "step": [
+        0.635,
+        643
+      ],
+      "accel": [
+        0.203,
+        2007
+      ],
+      "roll": [
+        0.004,
+        1645
+      ],
+      "excluded": 0
+    },
+    "Collar.R": {
+      "step": [
+        3.254,
+        2314
+      ],
+      "accel": [
+        2.932,
+        2312
+      ],
+      "roll": [
+        2.684,
+        2198
+      ],
+      "excluded": 0
+    },
+    "Humerus.R": {
+      "step": [
+        14.145,
+        173
+      ],
+      "accel": [
+        4.46,
+        2236
+      ],
+      "roll": [
+        137.287,
+        165
+      ],
+      "excluded": 0
+    },
+    "Ulna.R": {
+      "step": [
+        19.551,
+        2233
+      ],
+      "accel": [
+        8.453,
+        2232
+      ],
+      "roll": [
+        99.174,
+        1954
+      ],
+      "excluded": 0
+    },
+    "Hand.R": {
+      "step": [
+        8.319,
+        2236
+      ],
+      "accel": [
+        3.927,
+        156
+      ],
+      "roll": [
+        19.616,
+        1952
+      ],
+      "excluded": 0
+    },
+    "Femur.R": {
+      "step": [
+        14.749,
+        138
+      ],
+      "accel": [
+        5.194,
+        442
+      ],
+      "roll": [
+        66.797,
+        1227
+      ],
+      "excluded": 0
+    },
+    "Tibia.R": {
+      "step": [
+        20.544,
+        1412
+      ],
+      "accel": [
+        7.889,
+        2005
+      ],
+      "roll": [
+        21.603,
+        2311
+      ],
+      "excluded": 0
+    },
+    "Boot.R": {
+      "step": [
+        14.365,
+        1412
+      ],
+      "accel": [
+        5.672,
+        1199
+      ],
+      "roll": [
+        62.882,
+        1221
+      ],
+      "excluded": 0
+    },
+    "Deltoid.R": {
+      "step": [
+        13.529,
+        173
+      ],
+      "accel": [
+        4.312,
+        2233
+      ],
+      "roll": [
+        134.522,
+        164
+      ],
+      "excluded": 0
+    },
+    "Elbow.R": {
+      "step": [
+        9.496,
+        2233
+      ],
+      "accel": [
+        4.371,
+        2232
+      ],
+      "roll": [
+        26.854,
+        2093
+      ],
+      "excluded": 0
+    },
+    "Patella.R": {
+      "step": [
+        9.04,
+        1412
+      ],
+      "accel": [
+        3.471,
+        2005
+      ],
+      "roll": [
+        59.355,
+        411
+      ],
+      "excluded": 0
+    },
+    "Glute.R": {
+      "step": [
+        7.554,
+        138
+      ],
+      "accel": [
+        2.657,
+        442
+      ],
+      "roll": [
+        63.387,
+        1952
+      ],
+      "excluded": 0
+    },
+    "Collar.L": {
+      "step": [
+        2.409,
+        1969
+      ],
+      "accel": [
+        1.166,
+        1187
+      ],
+      "roll": [
+        2.894,
+        468
+      ],
+      "excluded": 0
+    },
+    "Humerus.L": {
+      "step": [
+        14.999,
+        1947
+      ],
+      "accel": [
+        3.236,
+        1191
+      ],
+      "roll": [
+        137.288,
+        1245
+      ],
+      "excluded": 0
+    },
+    "Ulna.L": {
+      "step": [
+        12.324,
+        1971
+      ],
+      "accel": [
+        5.335,
+        1974
+      ],
+      "roll": [
+        100.258,
+        1953
+      ],
+      "excluded": 0
+    },
+    "Hand.L": {
+      "step": [
+        7.431,
+        1971
+      ],
+      "accel": [
+        2.884,
+        1238
+      ],
+      "roll": [
+        23.401,
+        1953
+      ],
+      "excluded": 0
+    },
+    "Femur.L": {
+      "step": [
+        14.689,
+        1218
+      ],
+      "accel": [
+        4.235,
+        422
+      ],
+      "roll": [
+        72.831,
+        2242
+      ],
+      "excluded": 0
+    },
+    "Tibia.L": {
+      "step": [
+        21.276,
+        1057
+      ],
+      "accel": [
+        6.653,
+        1054
+      ],
+      "roll": [
+        26.148,
+        2309
+      ],
+      "excluded": 0
+    },
+    "Boot.L": {
+      "step": [
+        20.309,
+        1057
+      ],
+      "accel": [
+        7.883,
+        1056
+      ],
+      "roll": [
+        62.882,
+        141
+      ],
+      "excluded": 0
+    },
+    "Deltoid.L": {
+      "step": [
+        13.526,
+        1253
+      ],
+      "accel": [
+        2.993,
+        1192
+      ],
+      "roll": [
+        134.522,
+        1244
+      ],
+      "excluded": 0
+    },
+    "Elbow.L": {
+      "step": [
+        5.833,
+        1971
+      ],
+      "accel": [
+        2.587,
+        1974
+      ],
+      "roll": [
+        26.758,
+        232
+      ],
+      "excluded": 0
+    },
+    "Patella.L": {
+      "step": [
+        9.362,
+        1057
+      ],
+      "accel": [
+        2.927,
+        1054
+      ],
+      "roll": [
+        59.894,
+        414
+      ],
+      "excluded": 0
+    },
+    "Glute.L": {
+      "step": [
+        7.555,
+        1218
+      ],
+      "accel": [
+        2.164,
+        422
+      ],
+      "roll": [
+        55.588,
+        408
+      ],
+      "excluded": 0
+    }
+  },
+  "revised": {
+    "Pelvis": {
+      "step": [
+        7.906,
+        1637
+      ],
+      "accel": [
+        2.084,
+        1000
+      ],
+      "roll": [
+        179.684,
+        1624
+      ],
+      "excluded": 6
+    },
+    "Lumbar": {
+      "step": [
+        3.431,
+        2176
+      ],
+      "accel": [
+        1.202,
+        999
+      ],
+      "roll": [
+        25.945,
+        675
+      ],
+      "excluded": 0
+    },
+    "Chest": {
+      "step": [
+        2.42,
+        1165
+      ],
+      "accel": [
+        0.519,
+        1952
+      ],
+      "roll": [
+        18.749,
+        674
+      ],
+      "excluded": 0
+    },
+    "Neck": {
+      "step": [
+        2.272,
+        1646
+      ],
+      "accel": [
+        0.592,
+        2002
+      ],
+      "roll": [
+        19.25,
+        1383
+      ],
+      "excluded": 0
+    },
+    "Head": {
+      "step": [
+        3.534,
+        301
+      ],
+      "accel": [
+        0.829,
+        299
+      ],
+      "roll": [
+        29.223,
+        1382
+      ],
+      "excluded": 0
+    },
+    "Mandible": {
+      "step": [
+        0.635,
+        643
+      ],
+      "accel": [
+        0.203,
+        2007
+      ],
+      "roll": [
+        0.004,
+        1645
+      ],
+      "excluded": 0
+    },
+    "Collar.R": {
+      "step": [
+        3.254,
+        2314
+      ],
+      "accel": [
+        2.932,
+        2312
+      ],
+      "roll": [
+        2.684,
+        2198
+      ],
+      "excluded": 0
+    },
+    "Humerus.R": {
+      "step": [
+        12.784,
+        1947
+      ],
+      "accel": [
+        3.487,
+        1974
+      ],
+      "roll": [
+        110.428,
+        160
+      ],
+      "excluded": 0
+    },
+    "Ulna.R": {
+      "step": [
+        14.375,
+        2232
+      ],
+      "accel": [
+        5.114,
+        2232
+      ],
+      "roll": [
+        99.174,
+        1954
+      ],
+      "excluded": 0
+    },
+    "Hand.R": {
+      "step": [
+        7.943,
+        2236
+      ],
+      "accel": [
+        3.902,
+        156
+      ],
+      "roll": [
+        19.616,
+        1952
+      ],
+      "excluded": 0
+    },
+    "Femur.R": {
+      "step": [
+        14.749,
+        138
+      ],
+      "accel": [
+        5.194,
+        442
+      ],
+      "roll": [
+        66.797,
+        1227
+      ],
+      "excluded": 0
+    },
+    "Tibia.R": {
+      "step": [
+        20.544,
+        1412
+      ],
+      "accel": [
+        7.889,
+        2005
+      ],
+      "roll": [
+        21.603,
+        2311
+      ],
+      "excluded": 0
+    },
+    "Boot.R": {
+      "step": [
+        14.365,
+        1412
+      ],
+      "accel": [
+        5.672,
+        1199
+      ],
+      "roll": [
+        45.189,
+        129
+      ],
+      "excluded": 0
+    },
+    "Deltoid.R": {
+      "step": [
+        10.445,
+        1193
+      ],
+      "accel": [
+        3.909,
+        2233
+      ],
+      "roll": [
+        107.326,
+        160
+      ],
+      "excluded": 0
+    },
+    "Elbow.R": {
+      "step": [
+        6.575,
+        2232
+      ],
+      "accel": [
+        2.472,
+        1974
+      ],
+      "roll": [
+        26.854,
+        2093
+      ],
+      "excluded": 0
+    },
+    "Patella.R": {
+      "step": [
+        9.04,
+        1412
+      ],
+      "accel": [
+        3.471,
+        2005
+      ],
+      "roll": [
+        59.355,
+        411
+      ],
+      "excluded": 0
+    },
+    "Glute.R": {
+      "step": [
+        7.554,
+        138
+      ],
+      "accel": [
+        2.657,
+        442
+      ],
+      "roll": [
+        63.387,
+        1952
+      ],
+      "excluded": 0
+    },
+    "Collar.L": {
+      "step": [
+        2.409,
+        1969
+      ],
+      "accel": [
+        1.166,
+        1187
+      ],
+      "roll": [
+        2.894,
+        468
+      ],
+      "excluded": 0
+    },
+    "Humerus.L": {
+      "step": [
+        14.999,
+        1947
+      ],
+      "accel": [
+        3.236,
+        1191
+      ],
+      "roll": [
+        110.384,
+        1240
+      ],
+      "excluded": 0
+    },
+    "Ulna.L": {
+      "step": [
+        12.324,
+        1971
+      ],
+      "accel": [
+        5.335,
+        1974
+      ],
+      "roll": [
+        100.258,
+        1953
+      ],
+      "excluded": 0
+    },
+    "Hand.L": {
+      "step": [
+        7.431,
+        1971
+      ],
+      "accel": [
+        2.898,
+        1238
+      ],
+      "roll": [
+        23.401,
+        1953
+      ],
+      "excluded": 0
+    },
+    "Femur.L": {
+      "step": [
+        14.689,
+        1218
+      ],
+      "accel": [
+        4.235,
+        422
+      ],
+      "roll": [
+        72.831,
+        2242
+      ],
+      "excluded": 0
+    },
+    "Tibia.L": {
+      "step": [
+        21.276,
+        1057
+      ],
+      "accel": [
+        6.653,
+        1054
+      ],
+      "roll": [
+        26.148,
+        2309
+      ],
+      "excluded": 0
+    },
+    "Boot.L": {
+      "step": [
+        20.309,
+        1057
+      ],
+      "accel": [
+        7.883,
+        1056
+      ],
+      "roll": [
+        45.189,
+        1209
+      ],
+      "excluded": 0
+    },
+    "Deltoid.L": {
+      "step": [
+        11.018,
+        1947
+      ],
+      "accel": [
+        2.993,
+        1192
+      ],
+      "roll": [
+        107.328,
+        1240
+      ],
+      "excluded": 0
+    },
+    "Elbow.L": {
+      "step": [
+        5.833,
+        1971
+      ],
+      "accel": [
+        2.587,
+        1974
+      ],
+      "roll": [
+        26.758,
+        232
+      ],
+      "excluded": 0
+    },
+    "Patella.L": {
+      "step": [
+        9.362,
+        1057
+      ],
+      "accel": [
+        2.927,
+        1054
+      ],
+      "roll": [
+        59.894,
+        414
+      ],
+      "excluded": 0
+    },
+    "Glute.L": {
+      "step": [
+        7.555,
+        1218
+      ],
+      "accel": [
+        2.164,
+        422
+      ],
+      "roll": [
+        55.588,
+        408
+      ],
+      "excluded": 0
+    }
+  }
+}

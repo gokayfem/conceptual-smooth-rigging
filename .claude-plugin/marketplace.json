@@ -1,0 +1,12 @@
+{
+  "name": "conceptual-smooth-rigging",
+  "owner": { "name": "gokayfem" },
+  "plugins": [
+    {
+      "name": "conceptual-smooth-rigging",
+      "source": "./",
+      "description": "Plan a 3D scene, repair a performance and review it from multiple angles.",
+      "tags": ["blender", "animation", "rigging", "agent-skills"]
+    }
+  ]
+}

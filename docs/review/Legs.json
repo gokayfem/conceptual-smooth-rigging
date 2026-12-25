@@ -1,0 +1,1183 @@
+{
+  "scope": "Dressed Weir warrior through all 2,400 poses at 60 fps. Before is circuit/Weir.blend. After is axis/Warrior.blend.",
+  "after_sha256": "e3cc916db827acbc9c6cbade43d0f8e5357f66af3286c45122a04d5efef0a58c",
+  "samples": 2400,
+  "units": "Unscaled rest-space ratios. Extrema are [ratio, frame]. Frame numbers start at 1. Joint bands are rest-space center heights in metres.",
+  "probes": "96 material rays around each leg on 90 rings spaced 10 mm, from 0.12 through 1.01 m. Nearest intersections with the same-side bind mesh tracked by triangle barycentrics. Right and left include 4 and 5 missing rays respectively, bridged in the bind pose. Fourteen supplementary oblique rings per leg cross the hip crease with one missing ray per leg.",
+  "limits": [
+    "3D opposed widths measure distance between pairs of tagged surface points. They can look stable even as a section becomes an ellipse.",
+    "Support diameters measure the projected span of the sampled ring, in a fitted local frame, every two degrees. They exclude all other surfaces and cannot certify a screen silhouette or minimum tissue thickness.",
+    "The supplementary crease rings cross both pelvis and thigh. They can fold strongly as the thigh lifts, compressing material across the pinch.",
+    "Signed tubes and nonplanar area vectors can cancel across folds. Neither measures true muscle volume under clothing.",
+    "The armor is skinned along with the trousers and boots. The hard plates can flex. No guarantee of collision-free or watertight geometry is made."
+  ],
+  "method": [
+    "For the initially unsupported boot in each vault, keep the ankle pivot and swing. Smoothly saturate relative tibia-axis twist beyond 18 degrees toward 25 degrees. Ease the operation at window boundaries. The opposing foot and later supported foot channels are untouched.",
+    "Live AnkleR and AnkleL nodes replace the tibia/boot pair contribution with rotational interpolation and spread twist from 0.125 to 0.343 m in the bind coordinates. The correction is zero below 0.113 and above 0.40 m. Suit and Stitch follow.",
+    "Estimate a symmetric inverse stretch tensor from each posed thigh between 0.90 and 1.00 m. Remove its isotropic component. Key two overlapping native thigh shape modes per side, tapered toward the groin, knee and waistband. These four keyed curves are specific to this performance.",
+    "Use a rising camera arc over the final landing to reveal the right leg. After the change, maximum continuous time with its projected hip-to-knee length below half that in profile drops from 53 frames to zero. The sight angle is measured at the femur midpoint."
+  ],
+  "camera_bounds": {
+    "description": "Largest absolute clip-coordinate extrema, sampled every 13th body vertex and every 43rd strand point. Visible range ends at 1.",
+    "max_abs_bounds": [
+      0.6221639219566732,
+      0.8559601355467328,
+      0.4730394166999257,
+      0.8584297331247348
+    ]
+  },
+  "vault_eighth_frame_channels": {
+    "before": {
+      "L": {
+        "max_twist_degrees": 88.201,
+        "peak_frame": 142.5,
+        "max_total_rotation_change_per_eighth_frame_degrees": 0.959,
+        "max_twist_change_per_eighth_frame_degrees": 0.953
+      },
+      "R": {
+        "max_twist_degrees": 88.182,
+        "peak_frame": 1222.5,
+        "max_total_rotation_change_per_eighth_frame_degrees": 0.962,
+        "max_twist_change_per_eighth_frame_degrees": 0.96
+      }
+    },
+    "after": {
+      "L": {
+        "max_twist_degrees": 25.021,
+        "peak_frame": 151.5,
+        "max_total_rotation_change_per_eighth_frame_degrees": 0.94,
+        "max_twist_change_per_eighth_frame_degrees": 0.482
+      },
+      "R": {
+        "max_twist_degrees": 25.005,
+        "peak_frame": 1223.625,
+        "max_total_rotation_change_per_eighth_frame_degrees": 0.94,
+        "max_twist_change_per_eighth_frame_degrees": 0.475
+      }
+    }
+  },
+  "ankles": {
+    "frames": 2400,
+    "notes": "Minimum ratios vs rest followed by frame. Opposed widths are for paired material rays. Signed tube volumes use ruled slabs that can cancel on overlap. Clothed mesh measurements.",
+    "exact_pairs": 327,
+    "max_sole_shift_outside_edits_mm": 0.0,
+    "max_gap_increase_for_bind_duplicates_mm": 0.0,
+    "max_upper_leg_shift_mm": 30.678733825683594,
+    "R": {
+      "ankle": {
+        "before": {
+          "area": [
+            0.54103,
+            1222
+          ],
+          "width_p10": [
+            0.69137,
+            1222
+          ],
+          "width_median": [
+            0.7165,
+            1222
+          ],
+          "volume_signed_slabs": [
+            0.6673,
+            1220
+          ]
+        },
+        "after": {
+          "area": [
+            0.96308,
+            138
+          ],
+          "width_p10": [
+            0.95359,
+            130
+          ],
+          "width_median": [
+            0.98342,
+            2370
+          ],
+          "volume_signed_slabs": [
+            0.76334,
+            1767
+          ]
+        }
+      },
+      "mid_ankle": {
+        "before": {
+          "area": [
+            0.54103,
+            1222
+          ],
+          "width_p10": [
+            0.69137,
+            1222
+          ],
+          "width_median": [
+            0.7165,
+            1222
+          ],
+          "volume_signed_slabs": [
+            0.54802,
+            1220
+          ]
+        },
+        "after": {
+          "area": [
+            0.96308,
+            138
+          ],
+          "width_p10": [
+            0.95359,
+            130
+          ],
+          "width_median": [
+            0.98342,
+            2370
+          ],
+          "volume_signed_slabs": [
+            0.70344,
+            1767
+          ]
+        }
+      },
+      "upper_boot": {
+        "before": {
+          "area": [
+            0.95701,
+            1222
+          ],
+          "width_p10": [
+            0.95908,
+            1221
+          ],
+          "width_median": [
+            0.98019,
+            1221
+          ],
+          "volume_signed_slabs": [
+            0.99396,
+            2244
+          ]
+        },
+        "after": {
+          "area": [
+            0.99019,
+            139
+          ],
+          "width_p10": [
+            0.98836,
+            2239
+          ],
+          "width_median": [
+            0.99334,
+            2241
+          ],
+          "volume_signed_slabs": [
+            0.99289,
+            1767
+          ]
+        }
+      }
+    },
+    "L": {
+      "ankle": {
+        "before": {
+          "area": [
+            0.53461,
+            142
+          ],
+          "width_p10": [
+            0.68809,
+            142
+          ],
+          "width_median": [
+            0.71589,
+            142
+          ],
+          "volume_signed_slabs": [
+            0.66701,
+            140
+          ]
+        },
+        "after": {
+          "area": [
+            0.96496,
+            1218
+          ],
+          "width_p10": [
+            0.95771,
+            1210
+          ],
+          "width_median": [
+            0.98509,
+            1210
+          ],
+          "volume_signed_slabs": [
+            0.76661,
+            375
+          ]
+        }
+      },
+      "mid_ankle": {
+        "before": {
+          "area": [
+            0.53461,
+            142
+          ],
+          "width_p10": [
+            0.68809,
+            142
+          ],
+          "width_median": [
+            0.71589,
+            142
+          ],
+          "volume_signed_slabs": [
+            0.54498,
+            140
+          ]
+        },
+        "after": {
+          "area": [
+            0.96496,
+            1218
+          ],
+          "width_p10": [
+            0.95786,
+            1210
+          ],
+          "width_median": [
+            0.98509,
+            1210
+          ],
+          "volume_signed_slabs": [
+            0.70444,
+            375
+          ]
+        }
+      },
+      "upper_boot": {
+        "before": {
+          "area": [
+            0.95986,
+            142
+          ],
+          "width_p10": [
+            0.96773,
+            141
+          ],
+          "width_median": [
+            0.98171,
+            142
+          ],
+          "volume_signed_slabs": [
+            0.99518,
+            375
+          ]
+        },
+        "after": {
+          "area": [
+            0.99192,
+            1219
+          ],
+          "width_p10": [
+            0.99006,
+            1211
+          ],
+          "width_median": [
+            0.99493,
+            136
+          ],
+          "volume_signed_slabs": [
+            0.99297,
+            136
+          ]
+        }
+      }
+    }
+  },
+  "thigh_and_knee": {
+    "bands": {
+      "upper": [
+        0.91,
+        1.01
+      ],
+      "thigh": [
+        0.78,
+        0.96
+      ],
+      "lower": [
+        0.68,
+        0.84
+      ],
+      "knee": [
+        0.51,
+        0.75
+      ],
+      "crease": [
+        0.928,
+        1.165
+      ]
+    },
+    "R.upper": {
+      "before": {
+        "diameter_min": [
+          0.81396,
+          2240
+        ],
+        "diameter_max": [
+          1.25464,
+          2240
+        ],
+        "opposed_pair_min": [
+          0.81523,
+          2267
+        ],
+        "median_pair_min": [
+          0.94263,
+          1223
+        ],
+        "material_area_min": [
+          0.92238,
+          1224
+        ],
+        "approximate_signed_tube_min": [
+          0.74641,
+          1953
+        ],
+        "frame_1241": {
+          "diameter_min": 0.89332,
+          "diameter_max": 1.12778,
+          "opposed_pair_min": 0.8917,
+          "median_pair_min": 1.01233,
+          "material_area_min": 1.01063,
+          "approximate_signed_tube_min": 0.86962
+        },
+        "frame_2241": {
+          "diameter_min": 0.81401,
+          "diameter_max": 1.25399,
+          "opposed_pair_min": 0.81548,
+          "median_pair_min": 1.06735,
+          "material_area_min": 1.03822,
+          "approximate_signed_tube_min": 0.85628
+        }
+      },
+      "after": {
+        "diameter_min": [
+          0.87733,
+          1222
+        ],
+        "diameter_max": [
+          1.2013,
+          152
+        ],
+        "opposed_pair_min": [
+          0.87442,
+          2192
+        ],
+        "median_pair_min": [
+          0.94155,
+          1225
+        ],
+        "material_area_min": [
+          0.91305,
+          1223
+        ],
+        "approximate_signed_tube_min": [
+          0.76668,
+          1953
+        ],
+        "frame_1241": {
+          "diameter_min": 0.92771,
+          "diameter_max": 1.08305,
+          "opposed_pair_min": 0.92874,
+          "median_pair_min": 0.99148,
+          "material_area_min": 1.00854,
+          "approximate_signed_tube_min": 0.86407
+        },
+        "frame_2241": {
+          "diameter_min": 0.90323,
+          "diameter_max": 1.13581,
+          "opposed_pair_min": 0.91295,
+          "median_pair_min": 1.03825,
+          "material_area_min": 1.05041,
+          "approximate_signed_tube_min": 0.8632
+        }
+      }
+    },
+    "R.thigh": {
+      "before": {
+        "diameter_min": [
+          0.84275,
+          2240
+        ],
+        "diameter_max": [
+          1.24662,
+          2240
+        ],
+        "opposed_pair_min": [
+          0.838,
+          2241
+        ],
+        "median_pair_min": [
+          0.98217,
+          703
+        ],
+        "material_area_min": [
+          0.96917,
+          703
+        ],
+        "approximate_signed_tube_min": [
+          0.99805,
+          702
+        ],
+        "frame_1241": {
+          "diameter_min": 0.93269,
+          "diameter_max": 1.12228,
+          "opposed_pair_min": 0.91792,
+          "median_pair_min": 1.01665,
+          "material_area_min": 1.02303,
+          "approximate_signed_tube_min": 1.0343
+        },
+        "frame_2241": {
+          "diameter_min": 0.84311,
+          "diameter_max": 1.24642,
+          "opposed_pair_min": 0.838,
+          "median_pair_min": 1.01678,
+          "material_area_min": 1.01974,
+          "approximate_signed_tube_min": 1.05029
+        }
+      },
+      "after": {
+        "diameter_min": [
+          0.91028,
+          1222
+        ],
+        "diameter_max": [
+          1.15778,
+          1952
+        ],
+        "opposed_pair_min": [
+          0.91779,
+          2193
+        ],
+        "median_pair_min": [
+          0.98147,
+          703
+        ],
+        "material_area_min": [
+          0.97203,
+          703
+        ],
+        "approximate_signed_tube_min": [
+          0.99887,
+          1206
+        ],
+        "frame_1241": {
+          "diameter_min": 0.95258,
+          "diameter_max": 1.08538,
+          "opposed_pair_min": 0.95017,
+          "median_pair_min": 1.00304,
+          "material_area_min": 1.02289,
+          "approximate_signed_tube_min": 1.0349
+        },
+        "frame_2241": {
+          "diameter_min": 0.93189,
+          "diameter_max": 1.12754,
+          "opposed_pair_min": 0.92325,
+          "median_pair_min": 1.01474,
+          "material_area_min": 1.01986,
+          "approximate_signed_tube_min": 1.06453
+        }
+      }
+    },
+    "R.lower": {
+      "before": {
+        "diameter_min": [
+          0.91178,
+          2241
+        ],
+        "diameter_max": [
+          1.13071,
+          2240
+        ],
+        "opposed_pair_min": [
+          0.91507,
+          2240
+        ],
+        "median_pair_min": [
+          0.96179,
+          411
+        ],
+        "material_area_min": [
+          0.95089,
+          411
+        ],
+        "approximate_signed_tube_min": [
+          0.9871,
+          1407
+        ],
+        "frame_1241": {
+          "diameter_min": 0.96364,
+          "diameter_max": 1.0748,
+          "opposed_pair_min": 0.94994,
+          "median_pair_min": 1.00036,
+          "material_area_min": 1.00444,
+          "approximate_signed_tube_min": 1.15537
+        },
+        "frame_2241": {
+          "diameter_min": 0.91178,
+          "diameter_max": 1.13061,
+          "opposed_pair_min": 0.91516,
+          "median_pair_min": 0.97694,
+          "material_area_min": 0.97113,
+          "approximate_signed_tube_min": 1.22229
+        }
+      },
+      "after": {
+        "diameter_min": [
+          0.92836,
+          411
+        ],
+        "diameter_max": [
+          1.09499,
+          2241
+        ],
+        "opposed_pair_min": [
+          0.92325,
+          2241
+        ],
+        "median_pair_min": [
+          0.96179,
+          411
+        ],
+        "material_area_min": [
+          0.95089,
+          411
+        ],
+        "approximate_signed_tube_min": [
+          0.98706,
+          1407
+        ],
+        "frame_1241": {
+          "diameter_min": 0.97378,
+          "diameter_max": 1.07158,
+          "opposed_pair_min": 0.95287,
+          "median_pair_min": 1.00036,
+          "material_area_min": 1.00444,
+          "approximate_signed_tube_min": 1.15591
+        },
+        "frame_2241": {
+          "diameter_min": 0.94079,
+          "diameter_max": 1.09499,
+          "opposed_pair_min": 0.92325,
+          "median_pair_min": 0.97694,
+          "material_area_min": 0.97113,
+          "approximate_signed_tube_min": 1.22512
+        }
+      }
+    },
+    "R.knee": {
+      "before": {
+        "diameter_min": [
+          0.89992,
+          411
+        ],
+        "diameter_max": [
+          1.07568,
+          2193
+        ],
+        "opposed_pair_min": [
+          0.87907,
+          411
+        ],
+        "median_pair_min": [
+          0.94839,
+          411
+        ],
+        "material_area_min": [
+          0.89872,
+          411
+        ],
+        "approximate_signed_tube_min": [
+          0.82692,
+          139
+        ],
+        "frame_1241": {
+          "diameter_min": 0.96851,
+          "diameter_max": 1.07158,
+          "opposed_pair_min": 0.95956,
+          "median_pair_min": 0.98766,
+          "material_area_min": 0.97313,
+          "approximate_signed_tube_min": 0.98859
+        },
+        "frame_2241": {
+          "diameter_min": 0.92413,
+          "diameter_max": 1.05733,
+          "opposed_pair_min": 0.90446,
+          "median_pair_min": 0.96035,
+          "material_area_min": 0.92361,
+          "approximate_signed_tube_min": 0.92617
+        }
+      },
+      "after": {
+        "diameter_min": [
+          0.89992,
+          411
+        ],
+        "diameter_max": [
+          1.07568,
+          2193
+        ],
+        "opposed_pair_min": [
+          0.87907,
+          411
+        ],
+        "median_pair_min": [
+          0.94839,
+          411
+        ],
+        "material_area_min": [
+          0.89872,
+          411
+        ],
+        "approximate_signed_tube_min": [
+          0.82692,
+          139
+        ],
+        "frame_1241": {
+          "diameter_min": 0.96851,
+          "diameter_max": 1.07158,
+          "opposed_pair_min": 0.95956,
+          "median_pair_min": 0.98766,
+          "material_area_min": 0.97313,
+          "approximate_signed_tube_min": 0.98859
+        },
+        "frame_2241": {
+          "diameter_min": 0.92413,
+          "diameter_max": 1.05733,
+          "opposed_pair_min": 0.90446,
+          "median_pair_min": 0.96035,
+          "material_area_min": 0.92361,
+          "approximate_signed_tube_min": 0.92617
+        }
+      }
+    },
+    "R.crease": {
+      "before": {
+        "diameter_min": [
+          0.58361,
+          2241
+        ],
+        "diameter_max": [
+          1.27164,
+          147
+        ],
+        "opposed_pair_min": [
+          0.58219,
+          2241
+        ],
+        "median_pair_min": [
+          0.78026,
+          1225
+        ],
+        "material_area_min": [
+          0.57564,
+          1224
+        ],
+        "approximate_signed_tube_min": [
+          0.18982,
+          1953
+        ],
+        "frame_1241": {
+          "diameter_min": 0.6674,
+          "diameter_max": 1.06812,
+          "opposed_pair_min": 0.67885,
+          "median_pair_min": 0.86149,
+          "material_area_min": 0.71327,
+          "approximate_signed_tube_min": 0.622
+        },
+        "frame_2241": {
+          "diameter_min": 0.58361,
+          "diameter_max": 1.17801,
+          "opposed_pair_min": 0.58219,
+          "median_pair_min": 0.9262,
+          "material_area_min": 0.69665,
+          "approximate_signed_tube_min": 0.53796
+        }
+      },
+      "after": {
+        "diameter_min": [
+          0.61566,
+          1223
+        ],
+        "diameter_max": [
+          1.27164,
+          147
+        ],
+        "opposed_pair_min": [
+          0.59182,
+          1223
+        ],
+        "median_pair_min": [
+          0.77959,
+          1225
+        ],
+        "material_area_min": [
+          0.56905,
+          1224
+        ],
+        "approximate_signed_tube_min": [
+          0.19795,
+          1953
+        ],
+        "frame_1241": {
+          "diameter_min": 0.67609,
+          "diameter_max": 1.03961,
+          "opposed_pair_min": 0.6868,
+          "median_pair_min": 0.8654,
+          "material_area_min": 0.71407,
+          "approximate_signed_tube_min": 0.62008
+        },
+        "frame_2241": {
+          "diameter_min": 0.61973,
+          "diameter_max": 1.08978,
+          "opposed_pair_min": 0.6233,
+          "median_pair_min": 0.92553,
+          "material_area_min": 0.72307,
+          "approximate_signed_tube_min": 0.55064
+        }
+      }
+    },
+    "L.upper": {
+      "before": {
+        "diameter_min": [
+          0.86537,
+          143
+        ],
+        "diameter_max": [
+          1.24411,
+          2242
+        ],
+        "opposed_pair_min": [
+          0.84805,
+          2261
+        ],
+        "median_pair_min": [
+          0.9407,
+          144
+        ],
+        "material_area_min": [
+          0.92588,
+          143
+        ],
+        "approximate_signed_tube_min": [
+          0.7808,
+          407
+        ],
+        "frame_1241": {
+          "diameter_min": 0.92522,
+          "diameter_max": 1.21703,
+          "opposed_pair_min": 0.92634,
+          "median_pair_min": 1.01266,
+          "material_area_min": 1.0251,
+          "approximate_signed_tube_min": 0.99439
+        },
+        "frame_2241": {
+          "diameter_min": 0.88293,
+          "diameter_max": 1.24333,
+          "opposed_pair_min": 0.85857,
+          "median_pair_min": 0.97653,
+          "material_area_min": 1.02956,
+          "approximate_signed_tube_min": 0.80051
+        }
+      },
+      "after": {
+        "diameter_min": [
+          0.88775,
+          143
+        ],
+        "diameter_max": [
+          1.21673,
+          2243
+        ],
+        "opposed_pair_min": [
+          0.88435,
+          142
+        ],
+        "median_pair_min": [
+          0.94091,
+          144
+        ],
+        "material_area_min": [
+          0.91662,
+          143
+        ],
+        "approximate_signed_tube_min": [
+          0.79442,
+          407
+        ],
+        "frame_1241": {
+          "diameter_min": 0.97886,
+          "diameter_max": 1.18691,
+          "opposed_pair_min": 0.9723,
+          "median_pair_min": 1.00676,
+          "material_area_min": 1.03449,
+          "approximate_signed_tube_min": 1.00697
+        },
+        "frame_2241": {
+          "diameter_min": 0.91684,
+          "diameter_max": 1.21562,
+          "opposed_pair_min": 0.91912,
+          "median_pair_min": 0.98613,
+          "material_area_min": 1.04223,
+          "approximate_signed_tube_min": 0.80975
+        }
+      }
+    },
+    "L.thigh": {
+      "before": {
+        "diameter_min": [
+          0.89027,
+          142
+        ],
+        "diameter_max": [
+          1.17542,
+          2266
+        ],
+        "opposed_pair_min": [
+          0.89402,
+          2260
+        ],
+        "median_pair_min": [
+          0.98436,
+          744
+        ],
+        "material_area_min": [
+          0.96769,
+          2191
+        ],
+        "approximate_signed_tube_min": [
+          0.99791,
+          2190
+        ],
+        "frame_1241": {
+          "diameter_min": 0.94018,
+          "diameter_max": 1.10929,
+          "opposed_pair_min": 0.94035,
+          "median_pair_min": 1.01251,
+          "material_area_min": 1.0251,
+          "approximate_signed_tube_min": 1.01789
+        },
+        "frame_2241": {
+          "diameter_min": 0.94235,
+          "diameter_max": 1.15586,
+          "opposed_pair_min": 0.90024,
+          "median_pair_min": 1.005,
+          "material_area_min": 1.03691,
+          "approximate_signed_tube_min": 1.05315
+        }
+      },
+      "after": {
+        "diameter_min": [
+          0.90878,
+          142
+        ],
+        "diameter_max": [
+          1.13367,
+          2266
+        ],
+        "opposed_pair_min": [
+          0.92107,
+          143
+        ],
+        "median_pair_min": [
+          0.98394,
+          745
+        ],
+        "material_area_min": [
+          0.96882,
+          2191
+        ],
+        "approximate_signed_tube_min": [
+          1.00039,
+          127
+        ],
+        "frame_1241": {
+          "diameter_min": 0.98426,
+          "diameter_max": 1.081,
+          "opposed_pair_min": 0.9828,
+          "median_pair_min": 1.00949,
+          "material_area_min": 1.02688,
+          "approximate_signed_tube_min": 1.02581
+        },
+        "frame_2241": {
+          "diameter_min": 0.9656,
+          "diameter_max": 1.119,
+          "opposed_pair_min": 0.94265,
+          "median_pair_min": 1.01556,
+          "material_area_min": 1.03674,
+          "approximate_signed_tube_min": 1.06471
+        }
+      }
+    },
+    "L.lower": {
+      "before": {
+        "diameter_min": [
+          0.92656,
+          1219
+        ],
+        "diameter_max": [
+          1.08537,
+          2263
+        ],
+        "opposed_pair_min": [
+          0.92406,
+          1219
+        ],
+        "median_pair_min": [
+          0.96269,
+          1219
+        ],
+        "material_area_min": [
+          0.95031,
+          1219
+        ],
+        "approximate_signed_tube_min": [
+          0.99843,
+          1052
+        ],
+        "frame_1241": {
+          "diameter_min": 0.9848,
+          "diameter_max": 1.05693,
+          "opposed_pair_min": 0.98643,
+          "median_pair_min": 1.00136,
+          "material_area_min": 1.00868,
+          "approximate_signed_tube_min": 1.08625
+        },
+        "frame_2241": {
+          "diameter_min": 0.95712,
+          "diameter_max": 1.07986,
+          "opposed_pair_min": 0.94579,
+          "median_pair_min": 0.98843,
+          "material_area_min": 0.98805,
+          "approximate_signed_tube_min": 1.18372
+        }
+      },
+      "after": {
+        "diameter_min": [
+          0.92656,
+          1219
+        ],
+        "diameter_max": [
+          1.07968,
+          1473
+        ],
+        "opposed_pair_min": [
+          0.92406,
+          1219
+        ],
+        "median_pair_min": [
+          0.96269,
+          1219
+        ],
+        "material_area_min": [
+          0.95031,
+          1219
+        ],
+        "approximate_signed_tube_min": [
+          0.99837,
+          1052
+        ],
+        "frame_1241": {
+          "diameter_min": 0.98925,
+          "diameter_max": 1.05691,
+          "opposed_pair_min": 0.9864,
+          "median_pair_min": 1.00136,
+          "material_area_min": 1.00868,
+          "approximate_signed_tube_min": 1.08717
+        },
+        "frame_2241": {
+          "diameter_min": 0.96826,
+          "diameter_max": 1.07077,
+          "opposed_pair_min": 0.95171,
+          "median_pair_min": 0.98843,
+          "material_area_min": 0.98805,
+          "approximate_signed_tube_min": 1.18518
+        }
+      }
+    },
+    "L.knee": {
+      "before": {
+        "diameter_min": [
+          0.90042,
+          414
+        ],
+        "diameter_max": [
+          1.07175,
+          2233
+        ],
+        "opposed_pair_min": [
+          0.86764,
+          414
+        ],
+        "median_pair_min": [
+          0.94892,
+          414
+        ],
+        "material_area_min": [
+          0.89916,
+          414
+        ],
+        "approximate_signed_tube_min": [
+          0.8255,
+          1219
+        ],
+        "frame_1241": {
+          "diameter_min": 0.97777,
+          "diameter_max": 1.0514,
+          "opposed_pair_min": 0.96862,
+          "median_pair_min": 0.99264,
+          "material_area_min": 0.98539,
+          "approximate_signed_tube_min": 0.97765
+        },
+        "frame_2241": {
+          "diameter_min": 0.93717,
+          "diameter_max": 1.06954,
+          "opposed_pair_min": 0.9065,
+          "median_pair_min": 0.97052,
+          "material_area_min": 0.93737,
+          "approximate_signed_tube_min": 0.94914
+        }
+      },
+      "after": {
+        "diameter_min": [
+          0.90042,
+          414
+        ],
+        "diameter_max": [
+          1.07175,
+          2233
+        ],
+        "opposed_pair_min": [
+          0.86764,
+          414
+        ],
+        "median_pair_min": [
+          0.94892,
+          414
+        ],
+        "material_area_min": [
+          0.89916,
+          414
+        ],
+        "approximate_signed_tube_min": [
+          0.8255,
+          1219
+        ],
+        "frame_1241": {
+          "diameter_min": 0.97777,
+          "diameter_max": 1.0514,
+          "opposed_pair_min": 0.96862,
+          "median_pair_min": 0.99264,
+          "material_area_min": 0.98539,
+          "approximate_signed_tube_min": 0.97765
+        },
+        "frame_2241": {
+          "diameter_min": 0.93717,
+          "diameter_max": 1.06954,
+          "opposed_pair_min": 0.9065,
+          "median_pair_min": 0.97052,
+          "material_area_min": 0.93737,
+          "approximate_signed_tube_min": 0.94914
+        }
+      }
+    },
+    "L.crease": {
+      "before": {
+        "diameter_min": [
+          0.60914,
+          2260
+        ],
+        "diameter_max": [
+          1.27163,
+          1226
+        ],
+        "opposed_pair_min": [
+          0.59917,
+          143
+        ],
+        "median_pair_min": [
+          0.77671,
+          145
+        ],
+        "material_area_min": [
+          0.57845,
+          144
+        ],
+        "approximate_signed_tube_min": [
+          0.26874,
+          407
+        ],
+        "frame_1241": {
+          "diameter_min": 0.87512,
+          "diameter_max": 1.1711,
+          "opposed_pair_min": 0.87345,
+          "median_pair_min": 0.99238,
+          "material_area_min": 0.96265,
+          "approximate_signed_tube_min": 0.9728
+        },
+        "frame_2241": {
+          "diameter_min": 0.61852,
+          "diameter_max": 1.02744,
+          "opposed_pair_min": 0.63701,
+          "median_pair_min": 0.87372,
+          "material_area_min": 0.65822,
+          "approximate_signed_tube_min": 0.38276
+        }
+      },
+      "after": {
+        "diameter_min": [
+          0.62395,
+          143
+        ],
+        "diameter_max": [
+          1.27152,
+          1226
+        ],
+        "opposed_pair_min": [
+          0.59948,
+          143
+        ],
+        "median_pair_min": [
+          0.77754,
+          145
+        ],
+        "material_area_min": [
+          0.57193,
+          144
+        ],
+        "approximate_signed_tube_min": [
+          0.2737,
+          407
+        ],
+        "frame_1241": {
+          "diameter_min": 0.9097,
+          "diameter_max": 1.17202,
+          "opposed_pair_min": 0.91866,
+          "median_pair_min": 0.99423,
+          "material_area_min": 0.98739,
+          "approximate_signed_tube_min": 0.98801
+        },
+        "frame_2241": {
+          "diameter_min": 0.64272,
+          "diameter_max": 1.0279,
+          "opposed_pair_min": 0.64591,
+          "median_pair_min": 0.87999,
+          "material_area_min": 0.67786,
+          "approximate_signed_tube_min": 0.39238
+        }
+      }
+    }
+  }
+}

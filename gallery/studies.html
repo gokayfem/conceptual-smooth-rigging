@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Camera studies · Conceptual Smooth Rigging</title>
+<style>
+:root {
+  color-scheme: dark;
+  --page: #0d1419;
+  --panel: #17242c;
+  --edge: #364651;
+  --muted: #afbec6;
+  --mint: #79ebd8;
+  --gold: #ffce80;
+}
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at top right, #172832, transparent 66%), var(--page);
+  color: #edf4f6;
+  font: 16px/1.48 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+main { max-width: 1640px; margin: auto; padding: clamp(18px, 3vw, 48px) }
+h1 { font-size: clamp(28px, 3.3vw, 52px); font-weight: 550; letter-spacing: -.042em; margin: 0 0 18px }
+h2, h3 { font-size: 21px; margin: 0; font-weight: 570; letter-spacing: -.02em }
+p { margin: 9px 0 }
+a { color: var(--mint); text-underline-offset: .2em }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px }
+.eyebrow { font-size: 12px; font-weight: 650; letter-spacing: .11em; text-transform: uppercase; color: var(--mint) }
+nav, .pair, .notes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px }
+nav { grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 16px }
+button {
+  cursor: pointer; color: inherit; background: var(--panel);
+  border: 1px solid var(--edge); padding: 10px 13px; border-radius: 6px;
+  font: inherit; font-size: 14px;
+}
+button:hover { border-color: var(--mint) }
+button[aria-pressed=true] { background: var(--mint); color: #0d2325; border-color: var(--mint); font-weight: 650 }
+figure { margin: 0; color: var(--gold) }
+figure+figure { color: var(--mint) }
+figure a, figure img { display: block; width: 100%; aspect-ratio: 16/9; color: inherit; border-radius: 7px; cursor: zoom-in }
+figcaption, header { display: flex; gap: 10px; align-items: center; justify-content: space-between }
+figcaption { padding: 9px 0 5px; font-size: 15px; font-weight: 600 }
+.percent { font-size: 22px; font-weight: 650 }
+.bar { height: 3px; background: var(--edge) }
+.bar span { display: block; height: 100%; background: currentColor }
+.notes { margin: 27px 0 0; gap: clamp(22px, 4vw, 64px); align-items: start }
+#details, #prompt, .method { max-width: 70ch }
+.method { color: var(--muted); font-size: 14px }
+aside { padding: 15px 20px; background: var(--panel); border: 1px solid var(--edge); border-radius: 8px }
+aside button { padding: 8px 15px; border-color: #587781; color: var(--mint) }
+#status { color: var(--mint); font-size: 14px }
+#prompt { user-select: text }
+@media(max-width: 760px) {
+  nav { grid-template-columns: repeat(2, 1fr) }
+  nav button { padding: 9px 5px }
+  .pair, .notes { grid-template-columns: 1fr; gap: 21px }
+  .notes { margin-top: 20px }
+}
+</style>
+<main>
+  <div class="eyebrow">Conceptual Smooth Rigging &nbsp;/&nbsp; Orc warrior</div>
+  <h1>Hip-to-knee camera studies</h1>
+  <noscript>Enable JavaScript to switch studies or open the <a href="../docs/review/Review.md">frame review</a>.</noscript>
+  <nav aria-label="Choose a camera study"></nav>
+  <section aria-labelledby="title" aria-live="polite">
+    <div class="pair"></div>
+    <div class="notes">
+      <div>
+        <h2 id="title"></h2>
+        <p id="details"></p>
+        <p class="method">Each percentage is the shortest hip-to-knee length seen on screen for either leg during the shot, relative to a side view at the same depth and lens scale. It measures foreshortening. The stills share a film time, which may differ from the time of each minimum.</p>
+        <a href="../docs/review/Projection.json">Projection data</a> &nbsp;·&nbsp;
+        <a href="../docs/review/Review.md">Full review</a>
+      </div>
+      <aside>
+        <header><h3>Try this on your shot</h3><button type="button" id="copy">Copy prompt</button></header>
+        <p id="prompt"></p>
+        <span id="status" role="status"></span>
+      </aside>
+    </div>
+  </section>
+</main>
+<template id="panel">
+  <figure>
+    <a target="_blank" rel="noopener" title="Open the full-size still in a new tab"><img></a>
+    <figcaption><span></span><span class="percent"></span></figcaption>
+    <div class="bar" aria-hidden="true"><span></span></div>
+  </figure>
+</template>
+<script>
+const studies = [
+  {
+    title: 'Vault orbit', time: '0:17–0:24', frame: '01293', minima: [22, 88],
+    details: 'With the vault pose held, the original camera pointed nearly along the left thigh. The revised arc shows both hip-to-knee spans more clearly.',
+    prompt: 'Freeze the pose where a limb looks short. Orbit it in opaque clay and compare its projected length with a broadside view. Find an arc that keeps both sides readable. Check thickness independently in 3D before changing skin weights.'
+  },
+  {
+    title: 'Opposite-hand vault', time: '0:47–0:50', frame: '02899', minima: [45, 73],
+    details: 'The right thigh had the shortest projection in the earlier vault. In the revision, the left thigh sets the minimum. The obstacle still hides a foot briefly.',
+    prompt: 'Review the vault from approach to release. Track both hips, knees and feet against the obstacle and compare the shortest projected length on each side. Keep support contacts fixed. Check the opaque surface too, since a bone guide can show through an obstacle.'
+  },
+  {
+    title: 'Thigh close-up', time: '0:50–0:56', frame: '03221', minima: [46, 92],
+    details: 'Each hip stays 51.1 cm from its knee at this held pose. The revision keeps the thigh correction active throughout the orbit. The smallest sampled right thigh section still has only 83% of its resting area.',
+    prompt: 'Hold the revised mesh constant while turning the camera. Compare broadside and end-on views, then inspect narrow cross-sections through the thigh and hip fold. Report width and area separately. A clothed surface cannot establish internal muscle volume.'
+  },
+  {
+    title: 'Low crouch', time: 'around 1:50', frame: '06601', minima: [33, 72],
+    details: 'The earlier panel cropped at least one hip or knee throughout the shot. All four joints fit in the revision. The revised crouch spans a longer interval, so these stills show slightly different poses.',
+    prompt: 'Inspect the deepest crouch after the final crop. Keep every hip and knee in frame, then add a synchronized second view where the torso hides a leg. Compare the same pose time. A clear bone path alone cannot rule out armor folding into the hip.'
+  }
+];
+const el = selector => document.querySelector(selector);
+const nav = el('nav');
+function select(index) {
+  const s = studies[index];
+  [...nav.children].forEach((button, i) => button.setAttribute('aria-pressed', i === index));
+  el('#title').textContent = s.title + ' · ' + s.time;
+  el('#details').textContent = s.details;
+  el('#prompt').textContent = s.prompt;
+  el('#status').textContent = '';
+  const pair = ['original', 'revised'].map((version, i) => {
+    const panel = el('#panel').content.cloneNode(true);
+    const label = i ? 'Revised' : 'Earlier';
+    const src = '../docs/review/frames/' + version + '-' + s.frame + '.webp';
+    panel.querySelector('a').href = src;
+    panel.querySelector('img').alt = label + ' ' + s.title + ' at film frame ' + Number(s.frame);
+    panel.querySelector('img').src = src;
+    panel.querySelector('figcaption span').textContent = label + ' · shortest projection';
+    panel.querySelector('.percent').textContent = s.minima[i] + '%';
+    panel.querySelector('.bar span').style.width = s.minima[i] + '%';
+    return panel;
+  });
+  el('.pair').replaceChildren(...pair);
+}
+studies.forEach((s, index) => {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = s.title;
+  button.onclick = () => select(index);
+  nav.appendChild(button);
+});
+el('#copy').onclick = async () => {
+  const prompt = el('#prompt');
+  const text = prompt.textContent;
+  try {
+    await navigator.clipboard.writeText(text);
+    if (prompt.textContent === text) el('#status').textContent = 'Prompt copied.';
+  } catch {
+    // Some browsers block clipboard writes for local files.
+    if (prompt.textContent !== text) return;
+    window.getSelection().selectAllChildren(prompt);
+    el('#status').textContent = 'Text selected. Use your device’s Copy command.';
+  }
+};
+select(0);
+</script>
+</html>

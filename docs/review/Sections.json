@@ -1,0 +1,5549 @@
+{
+  "before_sha256": "03ec1ddd23b18efddaae694cea857b8922fa43a65c763cc4bd20305713721e90",
+  "after_sha256": "e3cc916db827acbc9c6cbade43d0f8e5357f66af3286c45122a04d5efef0a58c",
+  "frame_range_inclusive": [
+    1,
+    2400
+  ],
+  "fps": 60,
+  "method": [
+    "Both passes use evaluated native vertex positions from circuit/Weir.blend and axis/Warrior.blend with the same 187399 body and costume vertices. Pose comparisons use integer frames. Sides refer to the character.",
+    "From each bone point in the bind mesh cast 128 equally spaced radial rays to the nearest triangle. Track their original surface barycentric coordinates in each pose to form polygons. The first two sections sample from 35 to 85 percent of humerus length. The right shoulder extension uses oblique proximal circles to bypass the torso. Each tilt value is the tangent of the tilt angle.",
+    "For each polygon compute the oriented area vector. Its norm is the area estimate. Project onto the plane perpendicular to this vector. Rotate calipers from the first material point in increments of 1.5 degrees over a half turn and record the least and greatest projected extents. Normalize each by its corresponding bind width. This measures actual extents of the sampled outline and does not assume a circular section.",
+    "Signed volume is the sum of the volumes between adjacent material polygons. Each volume uses caps made of triangle fans and walls triangulated about the mean of four adjacent corner points. Slab locations are midway between the polygons.",
+    "All frame measurements and deviations are dimensionless ratios to their corresponding rest measures. RMS is the root mean square departure from a ratio of one across all 2400 frames and, if applicable, levels. First occurrences of extremes and the largest adjacent changes are listed.",
+    "These measurements include clothing and armor. Closest rays can jump between layers. A long gap in the sampled surface is represented by a straight chord. The left shoulder armor contains particularly long such steps. Folds can cancel in the signed integral and oriented area. Caliper widths include gaps and are insensitive to indentations. Nonplanar caps, shear and individual surface spikes can bias the measurements. The left shoulder attachment and portions of each upper arm lie outside the measured sections. These estimates cannot establish muscle volume or physical correctness."
+  ],
+  "regions": {
+    "upperArmR": {
+      "rings": 21,
+      "bone_fractions": [
+        0.35,
+        0.375,
+        0.4,
+        0.425,
+        0.45,
+        0.475,
+        0.5,
+        0.525,
+        0.55,
+        0.575,
+        0.6,
+        0.625,
+        0.65,
+        0.675,
+        0.7,
+        0.725,
+        0.75,
+        0.775,
+        0.8,
+        0.825,
+        0.85
+      ],
+      "rest_narrow_width_mm": [
+        267.3246155,
+        268.2247925,
+        270.828125,
+        272.859436,
+        273.9906921,
+        273.7928772,
+        273.1176147,
+        272.9424744,
+        271.9840393,
+        269.8527832,
+        267.4902039,
+        263.7140808,
+        258.1347961,
+        253.3113708,
+        247.526474,
+        243.3025513,
+        238.3089294,
+        234.5223389,
+        236.134079,
+        238.2136078,
+        237.6220093
+      ],
+      "rest_wide_width_mm": [
+        359.3618774,
+        361.5076599,
+        362.5426331,
+        361.6313477,
+        361.0950928,
+        359.7897339,
+        361.164093,
+        356.0463867,
+        352.0578918,
+        347.1916809,
+        340.4234009,
+        333.6101685,
+        330.0644836,
+        324.3043518,
+        319.0603333,
+        314.0210571,
+        310.3887939,
+        306.4875488,
+        301.5161133,
+        295.9434509,
+        288.7073059
+      ],
+      "max_rest_ring_step_mm": 14.7834871,
+      "max_rest_step_between_levels_mm": 13.1995071,
+      "missed_rays": 0,
+      "rest_segment_volume_liters": 12.5663297,
+      "before": {
+        "volume": {
+          "min": {
+            "value": 0.7694736,
+            "frame": 1190
+          },
+          "max": {
+            "value": 1.4081423,
+            "frame": 2311
+          },
+          "rms_deviation_from_rest": 0.0909301,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0792982,
+            "frame_pair": [
+              106,
+              107
+            ]
+          }
+        },
+        "area": {
+          "min": {
+            "value": 0.7126664,
+            "frame": 1954,
+            "bone_fraction": 0.775
+          },
+          "max": {
+            "value": 1.4029248,
+            "frame": 2203,
+            "bone_fraction": 0.35
+          },
+          "rms_deviation_from_rest": 0.0736479,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0649948,
+            "frame_pair": [
+              106,
+              107
+            ],
+            "bone_fraction": 0.35
+          }
+        },
+        "narrow_width": {
+          "min": {
+            "value": 0.7296112,
+            "frame": 1194,
+            "bone_fraction": 0.45
+          },
+          "max": {
+            "value": 1.3038447,
+            "frame": 139,
+            "bone_fraction": 0.35
+          },
+          "rms_deviation_from_rest": 0.0575037,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0612077,
+            "frame_pair": [
+              1945,
+              1946
+            ],
+            "bone_fraction": 0.35
+          }
+        },
+        "wide_width": {
+          "min": {
+            "value": 0.817324,
+            "frame": 1954,
+            "bone_fraction": 0.775
+          },
+          "max": {
+            "value": 1.2961837,
+            "frame": 2296,
+            "bone_fraction": 0.35
+          },
+          "rms_deviation_from_rest": 0.0552257,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0417616,
+            "frame_pair": [
+              106,
+              107
+            ],
+            "bone_fraction": 0.35
+          }
+        },
+        "slab_volume": {
+          "min": {
+            "value": 0.6298625,
+            "frame": 1954,
+            "bone_fraction": 0.8125
+          },
+          "max": {
+            "value": 1.7622347,
+            "frame": 2312,
+            "bone_fraction": 0.4375
+          },
+          "rms_deviation_from_rest": 0.1137619,
+          "largest_adjacent_change": {
+            "absolute_change": 0.132074,
+            "frame_pair": [
+              106,
+              107
+            ],
+            "bone_fraction": 0.4375
+          }
+        }
+      },
+      "after": {
+        "volume": {
+          "min": {
+            "value": 0.7556215,
+            "frame": 1193
+          },
+          "max": {
+            "value": 1.3458842,
+            "frame": 2219
+          },
+          "rms_deviation_from_rest": 0.0826689,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0525884,
+            "frame_pair": [
+              105,
+              106
+            ]
+          }
+        },
+        "area": {
+          "min": {
+            "value": 0.6438388,
+            "frame": 1194,
+            "bone_fraction": 0.45
+          },
+          "max": {
+            "value": 1.3706729,
+            "frame": 2219,
+            "bone_fraction": 0.35
+          },
+          "rms_deviation_from_rest": 0.0723104,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0733132,
+            "frame_pair": [
+              1192,
+              1193
+            ],
+            "bone_fraction": 0.475
+          }
+        },
+        "narrow_width": {
+          "min": {
+            "value": 0.6878905,
+            "frame": 1194,
+            "bone_fraction": 0.45
+          },
+          "max": {
+            "value": 1.2527647,
+            "frame": 2220,
+            "bone_fraction": 0.35
+          },
+          "rms_deviation_from_rest": 0.0593581,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0495514,
+            "frame_pair": [
+              1944,
+              1945
+            ],
+            "bone_fraction": 0.35
+          }
+        },
+        "wide_width": {
+          "min": {
+            "value": 0.8661599,
+            "frame": 1206,
+            "bone_fraction": 0.425
+          },
+          "max": {
+            "value": 1.2551484,
+            "frame": 2296,
+            "bone_fraction": 0.35
+          },
+          "rms_deviation_from_rest": 0.0521573,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0476169,
+            "frame_pair": [
+              1192,
+              1193
+            ],
+            "bone_fraction": 0.375
+          }
+        },
+        "slab_volume": {
+          "min": {
+            "value": 0.6327108,
+            "frame": 1193,
+            "bone_fraction": 0.4625
+          },
+          "max": {
+            "value": 1.7159236,
+            "frame": 2219,
+            "bone_fraction": 0.3625
+          },
+          "rms_deviation_from_rest": 0.0995031,
+          "largest_adjacent_change": {
+            "absolute_change": 0.1105012,
+            "frame_pair": [
+              1944,
+              1945
+            ],
+            "bone_fraction": 0.3625
+          }
+        }
+      },
+      "volume_closer_by_over_one_pct_rest": 236,
+      "volume_farther_by_over_one_pct_rest": 307,
+      "examples": {
+        "117": {
+          "before": {
+            "volume": 1.1372171,
+            "min_area": 0.8236194,
+            "min_narrow_width": 0.8793819,
+            "max_wide_width": 1.109557
+          },
+          "after": {
+            "volume": 1.1069927,
+            "min_area": 0.878112,
+            "min_narrow_width": 0.9350455,
+            "max_wide_width": 1.0750548
+          }
+        },
+        "123": {
+          "before": {
+            "volume": 1.1032559,
+            "min_area": 0.8880093,
+            "min_narrow_width": 0.9117591,
+            "max_wide_width": 1.0840523
+          },
+          "after": {
+            "volume": 1.0166256,
+            "min_area": 0.9051108,
+            "min_narrow_width": 0.9444863,
+            "max_wide_width": 1.0422325
+          }
+        },
+        "133": {
+          "before": {
+            "volume": 1.0214317,
+            "min_area": 0.9478139,
+            "min_narrow_width": 0.9437671,
+            "max_wide_width": 1.0801584
+          },
+          "after": {
+            "volume": 0.9344009,
+            "min_area": 0.9101755,
+            "min_narrow_width": 0.9320768,
+            "max_wide_width": 1.0380194
+          }
+        },
+        "152": {
+          "before": {
+            "volume": 1.0209376,
+            "min_area": 0.9563506,
+            "min_narrow_width": 0.9635769,
+            "max_wide_width": 1.038413
+          },
+          "after": {
+            "volume": 0.933217,
+            "min_area": 0.9311554,
+            "min_narrow_width": 0.9726058,
+            "max_wide_width": 0.9743862
+          }
+        },
+        "163": {
+          "before": {
+            "volume": 1.0135221,
+            "min_area": 0.8417809,
+            "min_narrow_width": 0.9309066,
+            "max_wide_width": 0.9884343
+          },
+          "after": {
+            "volume": 0.9682825,
+            "min_area": 0.8775133,
+            "min_narrow_width": 0.9351762,
+            "max_wide_width": 0.955571
+          }
+        },
+        "1190": {
+          "before": {
+            "volume": 0.7694736,
+            "min_area": 0.8053954,
+            "min_narrow_width": 0.7642316,
+            "max_wide_width": 1.0427458
+          },
+          "after": {
+            "volume": 0.7694736,
+            "min_area": 0.8053954,
+            "min_narrow_width": 0.7642316,
+            "max_wide_width": 1.0427458
+          }
+        },
+        "1194": {
+          "before": {
+            "volume": 0.777118,
+            "min_area": 0.7282531,
+            "min_narrow_width": 0.7296112,
+            "max_wide_width": 0.9636133
+          },
+          "after": {
+            "volume": 0.7624207,
+            "min_area": 0.6438388,
+            "min_narrow_width": 0.6878905,
+            "max_wide_width": 0.9482489
+          }
+        },
+        "1198": {
+          "before": {
+            "volume": 0.9092639,
+            "min_area": 0.7905341,
+            "min_narrow_width": 0.8107665,
+            "max_wide_width": 0.9805998
+          },
+          "after": {
+            "volume": 0.8964957,
+            "min_area": 0.7401179,
+            "min_narrow_width": 0.7895744,
+            "max_wide_width": 0.9515694
+          }
+        },
+        "1201": {
+          "before": {
+            "volume": 0.9536643,
+            "min_area": 0.7975543,
+            "min_narrow_width": 0.8195987,
+            "max_wide_width": 0.9704437
+          },
+          "after": {
+            "volume": 0.9457309,
+            "min_area": 0.7475913,
+            "min_narrow_width": 0.8102366,
+            "max_wide_width": 0.9547454
+          }
+        },
+        "1243": {
+          "before": {
+            "volume": 0.9678865,
+            "min_area": 0.9998791,
+            "min_narrow_width": 0.9854547,
+            "max_wide_width": 1.0429688
+          },
+          "after": {
+            "volume": 0.9588945,
+            "min_area": 0.9888812,
+            "min_narrow_width": 0.9792179,
+            "max_wide_width": 1.0343773
+          }
+        },
+        "1244": {
+          "before": {
+            "volume": 0.9719385,
+            "min_area": 1.0000804,
+            "min_narrow_width": 0.9856825,
+            "max_wide_width": 1.0436076
+          },
+          "after": {
+            "volume": 0.9671361,
+            "min_area": 0.9948325,
+            "min_narrow_width": 0.9824768,
+            "max_wide_width": 1.0387689
+          }
+        },
+        "1252": {
+          "before": {
+            "volume": 0.9740702,
+            "min_area": 0.9664165,
+            "min_narrow_width": 0.9402049,
+            "max_wide_width": 1.0328501
+          },
+          "after": {
+            "volume": 0.9740702,
+            "min_area": 0.9664165,
+            "min_narrow_width": 0.9402049,
+            "max_wide_width": 1.0328501
+          }
+        },
+        "1952": {
+          "before": {
+            "volume": 1.0440709,
+            "min_area": 0.7346474,
+            "min_narrow_width": 0.8655957,
+            "max_wide_width": 0.990711
+          },
+          "after": {
+            "volume": 1.0871476,
+            "min_area": 0.8285048,
+            "min_narrow_width": 0.9161795,
+            "max_wide_width": 0.961596
+          }
+        },
+        "1954": {
+          "before": {
+            "volume": 1.0199225,
+            "min_area": 0.7126664,
+            "min_narrow_width": 0.8489245,
+            "max_wide_width": 0.9966635
+          },
+          "after": {
+            "volume": 1.0684832,
+            "min_area": 0.8182786,
+            "min_narrow_width": 0.9097742,
+            "max_wide_width": 0.9645521
+          }
+        },
+        "1972": {
+          "before": {
+            "volume": 1.0001155,
+            "min_area": 0.9389836,
+            "min_narrow_width": 0.910215,
+            "max_wide_width": 1.0061321
+          },
+          "after": {
+            "volume": 0.9340388,
+            "min_area": 0.8587597,
+            "min_narrow_width": 0.8531155,
+            "max_wide_width": 0.9806608
+          }
+        },
+        "2231": {
+          "before": {
+            "volume": 1.2277663,
+            "min_area": 0.8783343,
+            "min_narrow_width": 0.9342792,
+            "max_wide_width": 1.1302819
+          },
+          "after": {
+            "volume": 1.2793544,
+            "min_area": 0.8831467,
+            "min_narrow_width": 0.9488646,
+            "max_wide_width": 1.1307424
+          }
+        },
+        "2309": {
+          "before": {
+            "volume": 1.3861476,
+            "min_area": 0.9567289,
+            "min_narrow_width": 0.9558219,
+            "max_wide_width": 1.2702346
+          },
+          "after": {
+            "volume": 1.2191499,
+            "min_area": 0.9285994,
+            "min_narrow_width": 0.9436771,
+            "max_wide_width": 1.2272729
+          }
+        },
+        "2311": {
+          "before": {
+            "volume": 1.4081423,
+            "min_area": 0.9599986,
+            "min_narrow_width": 0.9575397,
+            "max_wide_width": 1.2840947
+          },
+          "after": {
+            "volume": 1.2426215,
+            "min_area": 0.9288884,
+            "min_narrow_width": 0.9456636,
+            "max_wide_width": 1.241508
+          }
+        }
+      }
+    },
+    "upperArmL": {
+      "rings": 21,
+      "bone_fractions": [
+        0.35,
+        0.375,
+        0.4,
+        0.425,
+        0.45,
+        0.475,
+        0.5,
+        0.525,
+        0.55,
+        0.575,
+        0.6,
+        0.625,
+        0.65,
+        0.675,
+        0.7,
+        0.725,
+        0.75,
+        0.775,
+        0.8,
+        0.825,
+        0.85
+      ],
+      "rest_narrow_width_mm": [
+        314.0785828,
+        316.4113159,
+        318.7199707,
+        297.1267395,
+        296.6498718,
+        294.7653503,
+        293.0805969,
+        291.0180054,
+        288.3865356,
+        290.3465881,
+        282.0311279,
+        280.725708,
+        257.3968506,
+        252.8812561,
+        247.2229309,
+        242.8459473,
+        237.6031494,
+        233.56604,
+        235.2398834,
+        237.1360931,
+        237.8160706
+      ],
+      "rest_wide_width_mm": [
+        394.9335632,
+        394.513031,
+        364.742157,
+        372.7696533,
+        373.8391418,
+        378.2207642,
+        377.0868225,
+        373.1269836,
+        373.814209,
+        372.7219238,
+        350.9509277,
+        335.3557739,
+        330.8194885,
+        326.8662415,
+        321.0614319,
+        315.7272339,
+        311.7744751,
+        307.0227661,
+        301.8486023,
+        295.6640015,
+        289.0427856
+      ],
+      "max_rest_ring_step_mm": 62.0383287,
+      "max_rest_step_between_levels_mm": 43.8330662,
+      "missed_rays": 0,
+      "rest_segment_volume_liters": 13.8887633,
+      "before": {
+        "volume": {
+          "min": {
+            "value": 0.813365,
+            "frame": 1953
+          },
+          "max": {
+            "value": 1.2945497,
+            "frame": 2191
+          },
+          "rms_deviation_from_rest": 0.0771854,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0762469,
+            "frame_pair": [
+              1252,
+              1253
+            ]
+          }
+        },
+        "area": {
+          "min": {
+            "value": 0.5370455,
+            "frame": 1952,
+            "bone_fraction": 0.575
+          },
+          "max": {
+            "value": 1.2344106,
+            "frame": 1229,
+            "bone_fraction": 0.4
+          },
+          "rms_deviation_from_rest": 0.0673531,
+          "largest_adjacent_change": {
+            "absolute_change": 0.1125387,
+            "frame_pair": [
+              116,
+              117
+            ],
+            "bone_fraction": 0.575
+          }
+        },
+        "narrow_width": {
+          "min": {
+            "value": 0.7078954,
+            "frame": 1198,
+            "bone_fraction": 0.625
+          },
+          "max": {
+            "value": 1.1998916,
+            "frame": 1229,
+            "bone_fraction": 0.35
+          },
+          "rms_deviation_from_rest": 0.0614795,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0915732,
+            "frame_pair": [
+              116,
+              117
+            ],
+            "bone_fraction": 0.5
+          }
+        },
+        "wide_width": {
+          "min": {
+            "value": 0.8648363,
+            "frame": 686,
+            "bone_fraction": 0.775
+          },
+          "max": {
+            "value": 1.2087296,
+            "frame": 1972,
+            "bone_fraction": 0.625
+          },
+          "rms_deviation_from_rest": 0.0532029,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0868288,
+            "frame_pair": [
+              116,
+              117
+            ],
+            "bone_fraction": 0.625
+          }
+        },
+        "slab_volume": {
+          "min": {
+            "value": 0.4306591,
+            "frame": 706,
+            "bone_fraction": 0.6375
+          },
+          "max": {
+            "value": 1.8137939,
+            "frame": 1121,
+            "bone_fraction": 0.6375
+          },
+          "rms_deviation_from_rest": 0.1365451,
+          "largest_adjacent_change": {
+            "absolute_change": 0.3193107,
+            "frame_pair": [
+              1253,
+              1254
+            ],
+            "bone_fraction": 0.5875
+          }
+        }
+      },
+      "after": {
+        "volume": {
+          "min": {
+            "value": 0.8849482,
+            "frame": 1253
+          },
+          "max": {
+            "value": 1.221979,
+            "frame": 2192
+          },
+          "rms_deviation_from_rest": 0.0367177,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0356271,
+            "frame_pair": [
+              2184,
+              2185
+            ]
+          }
+        },
+        "area": {
+          "min": {
+            "value": 0.8215726,
+            "frame": 117,
+            "bone_fraction": 0.35
+          },
+          "max": {
+            "value": 1.132547,
+            "frame": 1229,
+            "bone_fraction": 0.35
+          },
+          "rms_deviation_from_rest": 0.0273262,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0404177,
+            "frame_pair": [
+              1947,
+              1948
+            ],
+            "bone_fraction": 0.85
+          }
+        },
+        "narrow_width": {
+          "min": {
+            "value": 0.9053465,
+            "frame": 1199,
+            "bone_fraction": 0.85
+          },
+          "max": {
+            "value": 1.1672416,
+            "frame": 1228,
+            "bone_fraction": 0.35
+          },
+          "rms_deviation_from_rest": 0.0203497,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0439672,
+            "frame_pair": [
+              1944,
+              1945
+            ],
+            "bone_fraction": 0.35
+          }
+        },
+        "wide_width": {
+          "min": {
+            "value": 0.8990859,
+            "frame": 1240,
+            "bone_fraction": 0.475
+          },
+          "max": {
+            "value": 1.0938728,
+            "frame": 2186,
+            "bone_fraction": 0.35
+          },
+          "rms_deviation_from_rest": 0.0266684,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0403272,
+            "frame_pair": [
+              116,
+              117
+            ],
+            "bone_fraction": 0.425
+          }
+        },
+        "slab_volume": {
+          "min": {
+            "value": 0.7379109,
+            "frame": 1125,
+            "bone_fraction": 0.4125
+          },
+          "max": {
+            "value": 2.1992734,
+            "frame": 1194,
+            "bone_fraction": 0.4125
+          },
+          "rms_deviation_from_rest": 0.0736715,
+          "largest_adjacent_change": {
+            "absolute_change": 0.238201,
+            "frame_pair": [
+              1947,
+              1948
+            ],
+            "bone_fraction": 0.5875
+          }
+        }
+      },
+      "volume_closer_by_over_one_pct_rest": 1847,
+      "volume_farther_by_over_one_pct_rest": 262,
+      "examples": {
+        "117": {
+          "before": {
+            "volume": 1.0523606,
+            "min_area": 0.8108503,
+            "min_narrow_width": 0.8973293,
+            "max_wide_width": 0.9992656
+          },
+          "after": {
+            "volume": 1.0409979,
+            "min_area": 0.8215726,
+            "min_narrow_width": 0.9056292,
+            "max_wide_width": 1.0062915
+          }
+        },
+        "123": {
+          "before": {
+            "volume": 1.0020812,
+            "min_area": 0.86757,
+            "min_narrow_width": 0.8756831,
+            "max_wide_width": 1.0095015
+          },
+          "after": {
+            "volume": 1.0122108,
+            "min_area": 0.9067831,
+            "min_narrow_width": 0.9538621,
+            "max_wide_width": 1.0012751
+          }
+        },
+        "133": {
+          "before": {
+            "volume": 0.9225907,
+            "min_area": 0.8670556,
+            "min_narrow_width": 0.8750417,
+            "max_wide_width": 0.9858723
+          },
+          "after": {
+            "volume": 0.953772,
+            "min_area": 0.913091,
+            "min_narrow_width": 0.9457067,
+            "max_wide_width": 1.0086141
+          }
+        },
+        "152": {
+          "before": {
+            "volume": 0.9578353,
+            "min_area": 0.9867307,
+            "min_narrow_width": 1.0040505,
+            "max_wide_width": 1.0110873
+          },
+          "after": {
+            "volume": 0.9723812,
+            "min_area": 0.9912803,
+            "min_narrow_width": 0.9977859,
+            "max_wide_width": 0.9981987
+          }
+        },
+        "163": {
+          "before": {
+            "volume": 0.9611558,
+            "min_area": 0.9509455,
+            "min_narrow_width": 1.0040009,
+            "max_wide_width": 1.0224016
+          },
+          "after": {
+            "volume": 0.967008,
+            "min_area": 0.9705249,
+            "min_narrow_width": 0.9873636,
+            "max_wide_width": 1.0053697
+          }
+        },
+        "1190": {
+          "before": {
+            "volume": 1.2070992,
+            "min_area": 0.962189,
+            "min_narrow_width": 0.9503641,
+            "max_wide_width": 1.1833171
+          },
+          "after": {
+            "volume": 1.177028,
+            "min_area": 0.9536968,
+            "min_narrow_width": 0.9812573,
+            "max_wide_width": 1.0556811
+          }
+        },
+        "1194": {
+          "before": {
+            "volume": 1.023728,
+            "min_area": 0.7046404,
+            "min_narrow_width": 0.7766224,
+            "max_wide_width": 1.1676066
+          },
+          "after": {
+            "volume": 1.1757674,
+            "min_area": 0.9133174,
+            "min_narrow_width": 0.9521179,
+            "max_wide_width": 1.0171094
+          }
+        },
+        "1198": {
+          "before": {
+            "volume": 0.8890513,
+            "min_area": 0.5693993,
+            "min_narrow_width": 0.7078954,
+            "max_wide_width": 1.1571236
+          },
+          "after": {
+            "volume": 1.120994,
+            "min_area": 0.868541,
+            "min_narrow_width": 0.9064779,
+            "max_wide_width": 1.0158452
+          }
+        },
+        "1201": {
+          "before": {
+            "volume": 0.9042417,
+            "min_area": 0.5880043,
+            "min_narrow_width": 0.711265,
+            "max_wide_width": 1.1419184
+          },
+          "after": {
+            "volume": 1.0781965,
+            "min_area": 0.8764875,
+            "min_narrow_width": 0.9077762,
+            "max_wide_width": 1.0132465
+          }
+        },
+        "1243": {
+          "before": {
+            "volume": 0.930429,
+            "min_area": 0.8424213,
+            "min_narrow_width": 0.9007998,
+            "max_wide_width": 0.9949241
+          },
+          "after": {
+            "volume": 0.9713436,
+            "min_area": 0.9052311,
+            "min_narrow_width": 0.9602728,
+            "max_wide_width": 0.9983078
+          }
+        },
+        "1244": {
+          "before": {
+            "volume": 0.9218284,
+            "min_area": 0.8406683,
+            "min_narrow_width": 0.9004605,
+            "max_wide_width": 0.9894011
+          },
+          "after": {
+            "volume": 0.9653136,
+            "min_area": 0.9047664,
+            "min_narrow_width": 0.961075,
+            "max_wide_width": 0.9983211
+          }
+        },
+        "1252": {
+          "before": {
+            "volume": 0.9772427,
+            "min_area": 0.917005,
+            "min_narrow_width": 0.9360222,
+            "max_wide_width": 1.0114621
+          },
+          "after": {
+            "volume": 0.8935533,
+            "min_area": 0.9182015,
+            "min_narrow_width": 0.9751564,
+            "max_wide_width": 0.9740983
+          }
+        },
+        "1952": {
+          "before": {
+            "volume": 0.8149495,
+            "min_area": 0.5370455,
+            "min_narrow_width": 0.7275498,
+            "max_wide_width": 1.1157354
+          },
+          "after": {
+            "volume": 1.1356165,
+            "min_area": 0.8493774,
+            "min_narrow_width": 0.9125547,
+            "max_wide_width": 1.0585845
+          }
+        },
+        "1954": {
+          "before": {
+            "volume": 0.8253622,
+            "min_area": 0.5699866,
+            "min_narrow_width": 0.7414625,
+            "max_wide_width": 1.1097795
+          },
+          "after": {
+            "volume": 1.1309506,
+            "min_area": 0.848772,
+            "min_narrow_width": 0.9105569,
+            "max_wide_width": 1.0610689
+          }
+        },
+        "1971": {
+          "before": {
+            "volume": 1.1872674,
+            "min_area": 1.0197686,
+            "min_narrow_width": 0.9913901,
+            "max_wide_width": 1.1951578
+          },
+          "after": {
+            "volume": 1.0418094,
+            "min_area": 0.9563837,
+            "min_narrow_width": 0.9537008,
+            "max_wide_width": 1.0411853
+          }
+        },
+        "2231": {
+          "before": {
+            "volume": 0.9511806,
+            "min_area": 0.8786141,
+            "min_narrow_width": 0.9312583,
+            "max_wide_width": 1.0126122
+          },
+          "after": {
+            "volume": 0.9783913,
+            "min_area": 0.9413621,
+            "min_narrow_width": 0.9481626,
+            "max_wide_width": 1.0037273
+          }
+        },
+        "2311": {
+          "before": {
+            "volume": 1.0791448,
+            "min_area": 0.9982284,
+            "min_narrow_width": 0.9533695,
+            "max_wide_width": 1.0964396
+          },
+          "after": {
+            "volume": 1.0119253,
+            "min_area": 0.9567649,
+            "min_narrow_width": 0.9453361,
+            "max_wide_width": 1.0340267
+          }
+        }
+      }
+    },
+    "upperArmAndCapR": {
+      "rings": 33,
+      "bone_fractions": [
+        0.0,
+        0.025,
+        0.05,
+        0.075,
+        0.1,
+        0.125,
+        0.15,
+        0.175,
+        0.2,
+        0.225,
+        0.25,
+        0.275,
+        0.3,
+        0.325,
+        0.35,
+        0.375,
+        0.4,
+        0.425,
+        0.45,
+        0.475,
+        0.5,
+        0.525,
+        0.55,
+        0.575,
+        0.6,
+        0.625,
+        0.65,
+        0.675,
+        0.7,
+        0.725,
+        0.75,
+        0.775,
+        0.8
+      ],
+      "rest_narrow_width_mm": [
+        355.278717,
+        348.7004089,
+        350.2575073,
+        351.8170166,
+        352.0144958,
+        350.5906372,
+        348.1825562,
+        341.3010864,
+        344.0446167,
+        338.9723511,
+        332.5667419,
+        326.0262756,
+        318.5056458,
+        309.1112976,
+        298.3329773,
+        288.7852173,
+        279.1771545,
+        275.5262146,
+        275.3522034,
+        274.7513123,
+        273.5238037,
+        272.5565796,
+        271.906311,
+        270.7381592,
+        267.6459045,
+        263.5057068,
+        258.1373901,
+        253.0706482,
+        248.4387207,
+        243.3516083,
+        237.8160553,
+        234.9501801,
+        236.0026245
+      ],
+      "rest_wide_width_mm": [
+        395.4030762,
+        391.6128235,
+        392.8866272,
+        390.1140137,
+        389.0038757,
+        388.5119629,
+        387.0210266,
+        383.8482056,
+        380.5329285,
+        375.4155579,
+        368.5538025,
+        365.7923584,
+        360.4224243,
+        362.2286072,
+        363.6320801,
+        363.8756409,
+        363.2131042,
+        361.9385376,
+        360.5175476,
+        359.0795898,
+        361.5684204,
+        356.4810181,
+        352.3809814,
+        347.278717,
+        340.2582703,
+        334.3027039,
+        330.2940674,
+        324.3768311,
+        319.1785278,
+        314.1711426,
+        310.4664612,
+        306.5072327,
+        301.6121826
+      ],
+      "max_rest_ring_step_mm": 17.4169781,
+      "max_rest_step_between_levels_mm": 19.3363775,
+      "missed_rays": 0,
+      "rest_segment_volume_liters": 22.4287665,
+      "before": {
+        "volume": {
+          "min": {
+            "value": 0.9094919,
+            "frame": 1207
+          },
+          "max": {
+            "value": 1.24606,
+            "frame": 2312
+          },
+          "rms_deviation_from_rest": 0.0478751,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0668755,
+            "frame_pair": [
+              106,
+              107
+            ]
+          }
+        },
+        "area": {
+          "min": {
+            "value": 0.7126134,
+            "frame": 1954,
+            "bone_fraction": 0.775
+          },
+          "max": {
+            "value": 1.1637183,
+            "frame": 2202,
+            "bone_fraction": 0.0
+          },
+          "rms_deviation_from_rest": 0.0542777,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0487688,
+            "frame_pair": [
+              1361,
+              1362
+            ],
+            "bone_fraction": 0.65
+          }
+        },
+        "narrow_width": {
+          "min": {
+            "value": 0.7489119,
+            "frame": 1195,
+            "bone_fraction": 0.55
+          },
+          "max": {
+            "value": 1.1291485,
+            "frame": 139,
+            "bone_fraction": 0.5
+          },
+          "rms_deviation_from_rest": 0.033431,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0412251,
+            "frame_pair": [
+              1970,
+              1971
+            ],
+            "bone_fraction": 0.0
+          }
+        },
+        "wide_width": {
+          "min": {
+            "value": 0.8172227,
+            "frame": 1954,
+            "bone_fraction": 0.775
+          },
+          "max": {
+            "value": 1.2489061,
+            "frame": 2296,
+            "bone_fraction": 0.0
+          },
+          "rms_deviation_from_rest": 0.0459876,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0397323,
+            "frame_pair": [
+              103,
+              104
+            ],
+            "bone_fraction": 0.425
+          }
+        },
+        "slab_volume": {
+          "min": {
+            "value": 0.6622061,
+            "frame": 1954,
+            "bone_fraction": 0.7375
+          },
+          "max": {
+            "value": 1.4982493,
+            "frame": 2311,
+            "bone_fraction": 0.5625
+          },
+          "rms_deviation_from_rest": 0.0715274,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0968936,
+            "frame_pair": [
+              106,
+              107
+            ],
+            "bone_fraction": 0.5625
+          }
+        }
+      },
+      "after": {
+        "volume": {
+          "min": {
+            "value": 0.8349106,
+            "frame": 152
+          },
+          "max": {
+            "value": 1.1786135,
+            "frame": 2219
+          },
+          "rms_deviation_from_rest": 0.0438116,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0499229,
+            "frame_pair": [
+              1192,
+              1193
+            ]
+          }
+        },
+        "area": {
+          "min": {
+            "value": 0.6848168,
+            "frame": 1194,
+            "bone_fraction": 0.525
+          },
+          "max": {
+            "value": 1.1582331,
+            "frame": 2202,
+            "bone_fraction": 0.0
+          },
+          "rms_deviation_from_rest": 0.0584938,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0755766,
+            "frame_pair": [
+              1192,
+              1193
+            ],
+            "bone_fraction": 0.45
+          }
+        },
+        "narrow_width": {
+          "min": {
+            "value": 0.735881,
+            "frame": 1194,
+            "bone_fraction": 0.55
+          },
+          "max": {
+            "value": 1.0987542,
+            "frame": 2201,
+            "bone_fraction": 0.025
+          },
+          "rms_deviation_from_rest": 0.0373936,
+          "largest_adjacent_change": {
+            "absolute_change": 0.0431856,
+            "frame_pair": [
+              2181,
+              2182
+            ],
+            "bone_fraction": 0.55
+          }
+        },
+        "wide_width": {
+          "min": {
+            "value": 0.8427864,
+            "frame": 1206,
+            "bone_fraction": 0.35
+          },
+          "max": {
+            "value": 1.2443656,
+            "frame": 2296,
+            "bone_fraction": 0.0
+          },
+          "rms_deviation_from_rest": 0.0453806,
+          "largest_adjacent_change": {
+            "absolute_change": 0.050973,
+            "frame_pair": [
+              1192,
+              1193
+            ],
+            "bone_fraction": 0.375
+          }
+        },
+        "slab_volume": {
+          "min": {
+            "value": 0.7029647,
+            "frame": 152,
+            "bone_fraction": 0.3125
+          },
+          "max": {
+            "value": 1.4267134,
+            "frame": 2220,
+            "bone_fraction": 0.5625
+          },
+          "rms_deviation_from_rest": 0.0624459,
+          "largest_adjacent_change": {
+            "absolute_change": 0.1206903,
+            "frame_pair": [
+              1192,
+              1193
+            ],
+            "bone_fraction": 0.1375
+          }
+        }
+      },
+      "volume_closer_by_over_one_pct_rest": 222,
+      "volume_farther_by_over_one_pct_rest": 458,
+      "examples": {
+        "117": {
+          "before": {
+            "volume": 1.0310956,
+            "min_area": 0.8235509,
+            "min_narrow_width": 0.8899807,
+            "max_wide_width": 1.0056558
+          },
+          "after": {
+            "volume": 0.9726577,
+            "min_area": 0.8257663,
+            "min_narrow_width": 0.911078,
+            "max_wide_width": 1.0045294
+          }
+        },
+        "123": {
+          "before": {
+            "volume": 1.0398827,
+            "min_area": 0.8943519,
+            "min_narrow_width": 0.9214755,
+            "max_wide_width": 0.9857009
+          },
+          "after": {
+            "volume": 0.945433,
+            "min_area": 0.8426792,
+            "min_narrow_width": 0.9079108,
+            "max_wide_width": 0.9844628
+          }
+        },
+        "133": {
+          "before": {
+            "volume": 0.9840393,
+            "min_area": 0.9478142,
+            "min_narrow_width": 0.9471306,
+            "max_wide_width": 1.0517642
+          },
+          "after": {
+            "volume": 0.8967738,
+            "min_area": 0.8813799,
+            "min_narrow_width": 0.9303052,
+            "max_wide_width": 1.0498078
+          }
+        },
+        "136": {
+          "before": {
+            "volume": 0.9978854,
+            "min_area": 0.9685597,
+            "min_narrow_width": 0.9630529,
+            "max_wide_width": 1.057216
+          },
+          "after": {
+            "volume": 0.9055313,
+            "min_area": 0.9398656,
+            "min_narrow_width": 0.9698138,
+            "max_wide_width": 1.0534202
+          }
+        },
+        "152": {
+          "before": {
+            "volume": 0.9196218,
+            "min_area": 0.956474,
+            "min_narrow_width": 0.9693277,
+            "max_wide_width": 1.0535352
+          },
+          "after": {
+            "volume": 0.8349106,
+            "min_area": 0.9225837,
+            "min_narrow_width": 0.9726228,
+            "max_wide_width": 1.0427742
+          }
+        },
+        "163": {
+          "before": {
+            "volume": 0.9754872,
+            "min_area": 0.8418623,
+            "min_narrow_width": 0.9086822,
+            "max_wide_width": 1.0306834
+          },
+          "after": {
+            "volume": 0.9153578,
+            "min_area": 0.8049507,
+            "min_narrow_width": 0.9015613,
+            "max_wide_width": 1.0156642
+          }
+        },
+        "1190": {
+          "before": {
+            "volume": 0.9584283,
+            "min_area": 0.8357729,
+            "min_narrow_width": 0.8322874,
+            "max_wide_width": 1.0473155
+          },
+          "after": {
+            "volume": 0.9584283,
+            "min_area": 0.8357729,
+            "min_narrow_width": 0.8322874,
+            "max_wide_width": 1.0473155
+          }
+        },
+        "1194": {
+          "before": {
+            "volume": 0.9098866,
+            "min_area": 0.7286794,
+            "min_narrow_width": 0.7513906,
+            "max_wide_width": 0.9997551
+          },
+          "after": {
+            "volume": 0.8496804,
+            "min_area": 0.6848168,
+            "min_narrow_width": 0.735881,
+            "max_wide_width": 0.9953752
+          }
+        },
+        "1198": {
+          "before": {
+            "volume": 0.9589007,
+            "min_area": 0.7905363,
+            "min_narrow_width": 0.8175873,
+            "max_wide_width": 0.9972436
+          },
+          "after": {
+            "volume": 0.9099114,
+            "min_area": 0.7505356,
+            "min_narrow_width": 0.8074472,
+            "max_wide_width": 0.9945191
+          }
+        },
+        "1201": {
+          "before": {
+            "volume": 0.976664,
+            "min_area": 0.7975513,
+            "min_narrow_width": 0.8257536,
+            "max_wide_width": 0.9869453
+          },
+          "after": {
+            "volume": 0.9348339,
+            "min_area": 0.7564681,
+            "min_narrow_width": 0.8148032,
+            "max_wide_width": 0.9843068
+          }
+        },
+        "1243": {
+          "before": {
+            "volume": 1.0056708,
+            "min_area": 1.0243092,
+            "min_narrow_width": 0.9985737,
+            "max_wide_width": 1.0433831
+          },
+          "after": {
+            "volume": 0.9979128,
+            "min_area": 1.0167912,
+            "min_narrow_width": 0.9951664,
+            "max_wide_width": 1.0347307
+          }
+        },
+        "1244": {
+          "before": {
+            "volume": 1.0055912,
+            "min_area": 1.0241829,
+            "min_narrow_width": 1.0004687,
+            "max_wide_width": 1.0439429
+          },
+          "after": {
+            "volume": 1.0016215,
+            "min_area": 1.0225208,
+            "min_narrow_width": 0.9998224,
+            "max_wide_width": 1.0390815
+          }
+        },
+        "1252": {
+          "before": {
+            "volume": 1.0091926,
+            "min_area": 1.0109322,
+            "min_narrow_width": 0.9853185,
+            "max_wide_width": 1.036976
+          },
+          "after": {
+            "volume": 1.0091926,
+            "min_area": 1.0109322,
+            "min_narrow_width": 0.9853185,
+            "max_wide_width": 1.036976
+          }
+        },
+        "1952": {
+          "before": {
+            "volume": 0.9531961,
+            "min_area": 0.7345821,
+            "min_narrow_width": 0.8662155,
+            "max_wide_width": 1.0262928
+          },
+          "after": {
+            "volume": 0.9441317,
+            "min_area": 0.8378141,
+            "min_narrow_width": 0.9276736,
+            "max_wide_width": 1.0174361
+          }
+        },
+        "1954": {
+          "before": {
+            "volume": 0.9218268,
+            "min_area": 0.7126134,
+            "min_narrow_width": 0.8508137,
+            "max_wide_width": 1.0270984
+          },
+          "after": {
+            "volume": 0.9154244,
+            "min_area": 0.8277908,
+            "min_narrow_width": 0.9005449,
+            "max_wide_width": 1.0195705
+          }
+        },
+        "2231": {
+          "before": {
+            "volume": 1.1126532,
+            "min_area": 0.8783694,
+            "min_narrow_width": 0.9187781,
+            "max_wide_width": 1.0295583
+          },
+          "after": {
+            "volume": 1.146935,
+            "min_area": 0.8831585,
+            "min_narrow_width": 0.9309711,
+            "max_wide_width": 1.0286658
+          }
+        },
+        "2309": {
+          "before": {
+            "volume": 1.2166815,
+            "min_area": 0.9669053,
+            "min_narrow_width": 0.8632892,
+            "max_wide_width": 1.2151407
+          },
+          "after": {
+            "volume": 1.0888922,
+            "min_area": 0.9155649,
+            "min_narrow_width": 0.8629097,
+            "max_wide_width": 1.2111211
+          }
+        },
+        "2311": {
+          "before": {
+            "volume": 1.2451989,
+            "min_area": 0.9566749,
+            "min_narrow_width": 0.8515192,
+            "max_wide_width": 1.2283593
+          },
+          "after": {
+            "volume": 1.1185309,
+            "min_area": 0.9157031,
+            "min_narrow_width": 0.8509357,
+            "max_wide_width": 1.2246712
+          }
+        }
+      },
+      "tilt_per_level": [
+        0.8,
+        0.7635,
+        0.727,
+        0.6905,
+        0.654,
+        0.6175,
+        0.581,
+        0.5445,
+        0.508,
+        0.4715,
+        0.435,
+        0.3985,
+        0.362,
+        0.3255,
+        0.289,
+        0.2525,
+        0.216,
+        0.1795,
+        0.143,
+        0.1065,
+        0.07,
+        0.0335,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "sampled_intersections": {
+    "method": "Blender BVHTree tests each upper-arm region against itself and the other body and costume triangles. All three vertices of an arm triangle must carry over 50 percent combined humerus and deltoid influence in hinge/Weir.blend. Both versions use this fixed region. Pairs with a shared vertex are excluded. Exclusive bins measure distance between triangle centers in the bind pose. Triangle counts are sensitive to tessellation and intentional overlapping layers. They do not measure penetration depth. Only the listed integer frames were tested.",
+    "columns": [
+      "at_most_45mm",
+      "over_45_up_to_310mm",
+      "over_310mm_within_arm",
+      "over_310mm_against_other_triangles"
+    ],
+    "sampled_frames": 50,
+    "frames": {
+      "21": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            577,
+            229,
+            0,
+            0
+          ],
+          "after": [
+            534,
+            166,
+            0,
+            0
+          ]
+        }
+      },
+      "116": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            919,
+            305,
+            0,
+            0
+          ],
+          "after": [
+            963,
+            266,
+            0,
+            0
+          ]
+        }
+      },
+      "117": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            793,
+            54,
+            0,
+            0
+          ],
+          "after": [
+            864,
+            144,
+            0,
+            0
+          ]
+        }
+      },
+      "123": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            127,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            710,
+            141,
+            0,
+            0
+          ],
+          "after": [
+            801,
+            141,
+            0,
+            0
+          ]
+        }
+      },
+      "133": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            627,
+            135,
+            0,
+            0
+          ],
+          "after": [
+            718,
+            135,
+            0,
+            0
+          ]
+        }
+      },
+      "159": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            734,
+            40,
+            0,
+            0
+          ],
+          "after": [
+            604,
+            87,
+            0,
+            0
+          ]
+        }
+      },
+      "160": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            713,
+            61,
+            0,
+            0
+          ],
+          "after": [
+            571,
+            91,
+            0,
+            0
+          ]
+        }
+      },
+      "163": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            690,
+            37,
+            0,
+            0
+          ],
+          "after": [
+            574,
+            66,
+            0,
+            0
+          ]
+        }
+      },
+      "165": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            641,
+            12,
+            0,
+            0
+          ],
+          "after": [
+            577,
+            63,
+            0,
+            0
+          ]
+        }
+      },
+      "168": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            571,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            553,
+            50,
+            0,
+            0
+          ]
+        }
+      },
+      "173": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            535,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            569,
+            52,
+            0,
+            0
+          ]
+        }
+      },
+      "411": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            747,
+            37,
+            0,
+            0
+          ],
+          "after": [
+            702,
+            22,
+            0,
+            0
+          ]
+        }
+      },
+      "566": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            509,
+            86,
+            0,
+            0
+          ],
+          "after": [
+            493,
+            66,
+            0,
+            0
+          ]
+        }
+      },
+      "1032": {
+        "R": {
+          "before": [
+            13,
+            97,
+            0,
+            0
+          ],
+          "after": [
+            13,
+            97,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            640,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            668,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "1190": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            1922,
+            900,
+            0,
+            0
+          ],
+          "after": [
+            1833,
+            1274,
+            0,
+            0
+          ]
+        }
+      },
+      "1198": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            2012,
+            2092,
+            0,
+            0
+          ],
+          "after": [
+            1866,
+            2116,
+            0,
+            0
+          ]
+        }
+      },
+      "1201": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            1884,
+            2108,
+            0,
+            0
+          ],
+          "after": [
+            1816,
+            2026,
+            0,
+            0
+          ]
+        }
+      },
+      "1232": {
+        "R": {
+          "before": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            4,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            1383,
+            626,
+            0,
+            0
+          ],
+          "after": [
+            1437,
+            626,
+            0,
+            0
+          ]
+        }
+      },
+      "1239": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            1227,
+            662,
+            0,
+            0
+          ],
+          "after": [
+            1253,
+            788,
+            0,
+            0
+          ]
+        }
+      },
+      "1240": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            1292,
+            662,
+            49,
+            0
+          ],
+          "after": [
+            1285,
+            827,
+            0,
+            0
+          ]
+        }
+      },
+      "1241": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            1247,
+            437,
+            96,
+            0
+          ],
+          "after": [
+            1225,
+            659,
+            0,
+            0
+          ]
+        }
+      },
+      "1242": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            1033,
+            376,
+            99,
+            0
+          ],
+          "after": [
+            1021,
+            642,
+            0,
+            0
+          ]
+        }
+      },
+      "1243": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            1062,
+            273,
+            92,
+            0
+          ],
+          "after": [
+            1042,
+            524,
+            0,
+            0
+          ]
+        }
+      },
+      "1244": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            927,
+            188,
+            0,
+            0
+          ],
+          "after": [
+            943,
+            434,
+            0,
+            0
+          ]
+        }
+      },
+      "1245": {
+        "R": {
+          "before": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            909,
+            174,
+            0,
+            0
+          ],
+          "after": [
+            870,
+            320,
+            0,
+            0
+          ]
+        }
+      },
+      "1246": {
+        "R": {
+          "before": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            4,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            872,
+            193,
+            0,
+            0
+          ],
+          "after": [
+            831,
+            322,
+            0,
+            0
+          ]
+        }
+      },
+      "1247": {
+        "R": {
+          "before": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            4,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            865,
+            179,
+            0,
+            0
+          ],
+          "after": [
+            776,
+            285,
+            0,
+            0
+          ]
+        }
+      },
+      "1248": {
+        "R": {
+          "before": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            4,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            855,
+            192,
+            0,
+            0
+          ],
+          "after": [
+            703,
+            224,
+            0,
+            0
+          ]
+        }
+      },
+      "1249": {
+        "R": {
+          "before": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            4,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            853,
+            124,
+            0,
+            0
+          ],
+          "after": [
+            637,
+            80,
+            0,
+            0
+          ]
+        }
+      },
+      "1250": {
+        "R": {
+          "before": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            4,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            789,
+            190,
+            0,
+            0
+          ],
+          "after": [
+            620,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "1251": {
+        "R": {
+          "before": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            4,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            741,
+            187,
+            0,
+            0
+          ],
+          "after": [
+            679,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "1252": {
+        "R": {
+          "before": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            618,
+            102,
+            0,
+            0
+          ],
+          "after": [
+            748,
+            30,
+            0,
+            0
+          ]
+        }
+      },
+      "1253": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            532,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            797,
+            20,
+            0,
+            0
+          ]
+        }
+      },
+      "1254": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            839,
+            164,
+            0,
+            0
+          ],
+          "after": [
+            731,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "1255": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            996,
+            316,
+            0,
+            0
+          ],
+          "after": [
+            618,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "1552": {
+        "R": {
+          "before": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            516,
+            55,
+            0,
+            0
+          ],
+          "after": [
+            518,
+            135,
+            0,
+            0
+          ]
+        }
+      },
+      "1891": {
+        "R": {
+          "before": [
+            0,
+            26,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            28,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            687,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            681,
+            62,
+            0,
+            0
+          ]
+        }
+      },
+      "1952": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            2118,
+            1977,
+            48,
+            0
+          ],
+          "after": [
+            2007,
+            2268,
+            0,
+            0
+          ]
+        }
+      },
+      "1953": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            2124,
+            1959,
+            126,
+            8
+          ],
+          "after": [
+            2062,
+            2393,
+            78,
+            0
+          ]
+        }
+      },
+      "1954": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            2213,
+            1995,
+            170,
+            10
+          ],
+          "after": [
+            2204,
+            2333,
+            96,
+            12
+          ]
+        }
+      },
+      "1959": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            2279,
+            1829,
+            0,
+            0
+          ],
+          "after": [
+            2172,
+            2242,
+            0,
+            0
+          ]
+        }
+      },
+      "1961": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            2188,
+            1414,
+            4,
+            27
+          ],
+          "after": [
+            2055,
+            1833,
+            0,
+            2
+          ]
+        }
+      },
+      "1968": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            836,
+            160,
+            0,
+            0
+          ],
+          "after": [
+            804,
+            240,
+            0,
+            0
+          ]
+        }
+      },
+      "2191": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            1567,
+            1372,
+            0,
+            0
+          ],
+          "after": [
+            1558,
+            1629,
+            0,
+            0
+          ]
+        }
+      },
+      "2212": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            599,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            578,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "2224": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            1431,
+            422,
+            0,
+            0
+          ],
+          "after": [
+            1317,
+            322,
+            0,
+            0
+          ]
+        }
+      },
+      "2227": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            1298,
+            243,
+            0,
+            0
+          ],
+          "after": [
+            978,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "2231": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            856,
+            71,
+            0,
+            0
+          ],
+          "after": [
+            692,
+            9,
+            0,
+            0
+          ]
+        }
+      },
+      "2264": {
+        "R": {
+          "before": [
+            19,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            569,
+            52,
+            0,
+            0
+          ],
+          "after": [
+            554,
+            104,
+            0,
+            0
+          ]
+        }
+      },
+      "2311": {
+        "R": {
+          "before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "L": {
+          "before": [
+            577,
+            0,
+            0,
+            0
+          ],
+          "after": [
+            595,
+            48,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "warning": "Additional local intersections occur between the inside of the bare right arm and the chest at frames 122 through 126. Most of this patch faces inward. Local crossings also persist on the armored side. A low count of distant pairs does not imply the surface is free of intersections.",
+    "interval_note": "Five additional integer-frame intervals test one side at a time. Counts use the same four bins. Each retained pair of rows is ordered before, then after. Frames with no intersections in either version are omitted. These intervals partially repeat the both-arm samples. Counts summed over frames can include the same pair many times.",
+    "intervals": {
+      "R_knuckle": {
+        "bounds": [
+          106,
+          172
+        ],
+        "summary": {
+          "before": {
+            "sum_across_frames": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max_per_bin": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "peak_far": 0,
+            "peak_far_frame": null,
+            "frames_any_over_45_mm": 0,
+            "frames_any_over_310_mm": 0
+          },
+          "after": {
+            "sum_across_frames": [
+              0,
+              544,
+              0,
+              0
+            ],
+            "max_per_bin": [
+              0,
+              147,
+              0,
+              0
+            ],
+            "peak_far": 0,
+            "peak_far_frame": null,
+            "frames_any_over_45_mm": 5,
+            "frames_any_over_310_mm": 0
+          }
+        },
+        "frames_with_crossings": {
+          "122": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              93,
+              0,
+              0
+            ]
+          ],
+          "123": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              127,
+              0,
+              0
+            ]
+          ],
+          "124": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              147,
+              0,
+              0
+            ]
+          ],
+          "125": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              129,
+              0,
+              0
+            ]
+          ],
+          "126": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              48,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "L_knuckle": {
+        "bounds": [
+          1186,
+          1255
+        ],
+        "summary": {
+          "before": {
+            "sum_across_frames": [
+              93641,
+              51583,
+              336,
+              0
+            ],
+            "max_per_bin": [
+              2074,
+              2233,
+              99,
+              0
+            ],
+            "peak_far": 99,
+            "peak_far_frame": 1242,
+            "frames_any_over_45_mm": 69,
+            "frames_any_over_310_mm": 4
+          },
+          "after": {
+            "sum_across_frames": [
+              92255,
+              55668,
+              0,
+              0
+            ],
+            "max_per_bin": [
+              1995,
+              2276,
+              0,
+              0
+            ],
+            "peak_far": 0,
+            "peak_far_frame": null,
+            "frames_any_over_45_mm": 66,
+            "frames_any_over_310_mm": 0
+          }
+        },
+        "frames_with_crossings": {
+          "1186": [
+            [
+              692,
+              14,
+              0,
+              0
+            ],
+            [
+              662,
+              14,
+              0,
+              0
+            ]
+          ],
+          "1187": [
+            [
+              881,
+              163,
+              0,
+              0
+            ],
+            [
+              810,
+              122,
+              0,
+              0
+            ]
+          ],
+          "1188": [
+            [
+              1357,
+              654,
+              0,
+              0
+            ],
+            [
+              1310,
+              670,
+              0,
+              0
+            ]
+          ],
+          "1189": [
+            [
+              1878,
+              979,
+              0,
+              0
+            ],
+            [
+              1549,
+              1296,
+              0,
+              0
+            ]
+          ],
+          "1190": [
+            [
+              1922,
+              900,
+              0,
+              0
+            ],
+            [
+              1833,
+              1274,
+              0,
+              0
+            ]
+          ],
+          "1191": [
+            [
+              1866,
+              986,
+              0,
+              0
+            ],
+            [
+              1896,
+              1246,
+              0,
+              0
+            ]
+          ],
+          "1192": [
+            [
+              2026,
+              1331,
+              0,
+              0
+            ],
+            [
+              1995,
+              1606,
+              0,
+              0
+            ]
+          ],
+          "1193": [
+            [
+              1977,
+              1656,
+              0,
+              0
+            ],
+            [
+              1864,
+              1873,
+              0,
+              0
+            ]
+          ],
+          "1194": [
+            [
+              1940,
+              1555,
+              0,
+              0
+            ],
+            [
+              1839,
+              1712,
+              0,
+              0
+            ]
+          ],
+          "1195": [
+            [
+              2022,
+              1593,
+              0,
+              0
+            ],
+            [
+              1836,
+              1718,
+              0,
+              0
+            ]
+          ],
+          "1196": [
+            [
+              2074,
+              1789,
+              0,
+              0
+            ],
+            [
+              1834,
+              1858,
+              0,
+              0
+            ]
+          ],
+          "1197": [
+            [
+              2015,
+              1869,
+              0,
+              0
+            ],
+            [
+              1803,
+              1972,
+              0,
+              0
+            ]
+          ],
+          "1198": [
+            [
+              2012,
+              2092,
+              0,
+              0
+            ],
+            [
+              1866,
+              2116,
+              0,
+              0
+            ]
+          ],
+          "1199": [
+            [
+              1961,
+              2055,
+              0,
+              0
+            ],
+            [
+              1841,
+              2215,
+              0,
+              0
+            ]
+          ],
+          "1200": [
+            [
+              1900,
+              2233,
+              0,
+              0
+            ],
+            [
+              1750,
+              2023,
+              0,
+              0
+            ]
+          ],
+          "1201": [
+            [
+              1884,
+              2108,
+              0,
+              0
+            ],
+            [
+              1816,
+              2026,
+              0,
+              0
+            ]
+          ],
+          "1202": [
+            [
+              1829,
+              1858,
+              0,
+              0
+            ],
+            [
+              1814,
+              1970,
+              0,
+              0
+            ]
+          ],
+          "1203": [
+            [
+              1900,
+              1731,
+              0,
+              0
+            ],
+            [
+              1915,
+              2276,
+              0,
+              0
+            ]
+          ],
+          "1204": [
+            [
+              1943,
+              1749,
+              0,
+              0
+            ],
+            [
+              1894,
+              2172,
+              0,
+              0
+            ]
+          ],
+          "1205": [
+            [
+              1772,
+              1603,
+              0,
+              0
+            ],
+            [
+              1844,
+              1789,
+              0,
+              0
+            ]
+          ],
+          "1206": [
+            [
+              1655,
+              1434,
+              0,
+              0
+            ],
+            [
+              1711,
+              1559,
+              0,
+              0
+            ]
+          ],
+          "1207": [
+            [
+              1547,
+              1149,
+              0,
+              0
+            ],
+            [
+              1644,
+              1252,
+              0,
+              0
+            ]
+          ],
+          "1208": [
+            [
+              1578,
+              857,
+              0,
+              0
+            ],
+            [
+              1619,
+              855,
+              0,
+              0
+            ]
+          ],
+          "1209": [
+            [
+              1388,
+              645,
+              0,
+              0
+            ],
+            [
+              1365,
+              591,
+              0,
+              0
+            ]
+          ],
+          "1210": [
+            [
+              1238,
+              610,
+              0,
+              0
+            ],
+            [
+              1209,
+              595,
+              0,
+              0
+            ]
+          ],
+          "1211": [
+            [
+              1199,
+              345,
+              0,
+              0
+            ],
+            [
+              1210,
+              352,
+              0,
+              0
+            ]
+          ],
+          "1212": [
+            [
+              1099,
+              131,
+              0,
+              0
+            ],
+            [
+              1136,
+              131,
+              0,
+              0
+            ]
+          ],
+          "1213": [
+            [
+              946,
+              95,
+              0,
+              0
+            ],
+            [
+              1007,
+              95,
+              0,
+              0
+            ]
+          ],
+          "1214": [
+            [
+              948,
+              86,
+              0,
+              0
+            ],
+            [
+              1014,
+              86,
+              0,
+              0
+            ]
+          ],
+          "1215": [
+            [
+              898,
+              101,
+              0,
+              0
+            ],
+            [
+              952,
+              101,
+              0,
+              0
+            ]
+          ],
+          "1216": [
+            [
+              957,
+              100,
+              0,
+              0
+            ],
+            [
+              1019,
+              100,
+              0,
+              0
+            ]
+          ],
+          "1217": [
+            [
+              931,
+              113,
+              0,
+              0
+            ],
+            [
+              999,
+              113,
+              0,
+              0
+            ]
+          ],
+          "1218": [
+            [
+              1057,
+              159,
+              0,
+              0
+            ],
+            [
+              1138,
+              159,
+              0,
+              0
+            ]
+          ],
+          "1219": [
+            [
+              1231,
+              217,
+              0,
+              0
+            ],
+            [
+              1298,
+              217,
+              0,
+              0
+            ]
+          ],
+          "1220": [
+            [
+              1347,
+              522,
+              0,
+              0
+            ],
+            [
+              1396,
+              522,
+              0,
+              0
+            ]
+          ],
+          "1221": [
+            [
+              1418,
+              704,
+              0,
+              0
+            ],
+            [
+              1461,
+              704,
+              0,
+              0
+            ]
+          ],
+          "1222": [
+            [
+              1405,
+              687,
+              0,
+              0
+            ],
+            [
+              1441,
+              687,
+              0,
+              0
+            ]
+          ],
+          "1223": [
+            [
+              1421,
+              641,
+              0,
+              0
+            ],
+            [
+              1475,
+              641,
+              0,
+              0
+            ]
+          ],
+          "1224": [
+            [
+              1406,
+              601,
+              0,
+              0
+            ],
+            [
+              1431,
+              601,
+              0,
+              0
+            ]
+          ],
+          "1225": [
+            [
+              1361,
+              645,
+              0,
+              0
+            ],
+            [
+              1387,
+              645,
+              0,
+              0
+            ]
+          ],
+          "1226": [
+            [
+              1307,
+              637,
+              0,
+              0
+            ],
+            [
+              1328,
+              637,
+              0,
+              0
+            ]
+          ],
+          "1227": [
+            [
+              1264,
+              579,
+              0,
+              0
+            ],
+            [
+              1311,
+              579,
+              0,
+              0
+            ]
+          ],
+          "1228": [
+            [
+              1240,
+              602,
+              0,
+              0
+            ],
+            [
+              1293,
+              602,
+              0,
+              0
+            ]
+          ],
+          "1229": [
+            [
+              1285,
+              669,
+              0,
+              0
+            ],
+            [
+              1351,
+              669,
+              0,
+              0
+            ]
+          ],
+          "1230": [
+            [
+              1302,
+              768,
+              0,
+              0
+            ],
+            [
+              1348,
+              768,
+              0,
+              0
+            ]
+          ],
+          "1231": [
+            [
+              1351,
+              762,
+              0,
+              0
+            ],
+            [
+              1394,
+              762,
+              0,
+              0
+            ]
+          ],
+          "1232": [
+            [
+              1383,
+              626,
+              0,
+              0
+            ],
+            [
+              1437,
+              626,
+              0,
+              0
+            ]
+          ],
+          "1233": [
+            [
+              1384,
+              539,
+              0,
+              0
+            ],
+            [
+              1414,
+              539,
+              0,
+              0
+            ]
+          ],
+          "1234": [
+            [
+              1312,
+              667,
+              0,
+              0
+            ],
+            [
+              1357,
+              670,
+              0,
+              0
+            ]
+          ],
+          "1235": [
+            [
+              1320,
+              625,
+              0,
+              0
+            ],
+            [
+              1355,
+              629,
+              0,
+              0
+            ]
+          ],
+          "1236": [
+            [
+              1302,
+              596,
+              0,
+              0
+            ],
+            [
+              1348,
+              637,
+              0,
+              0
+            ]
+          ],
+          "1237": [
+            [
+              1320,
+              666,
+              0,
+              0
+            ],
+            [
+              1350,
+              721,
+              0,
+              0
+            ]
+          ],
+          "1238": [
+            [
+              1333,
+              668,
+              0,
+              0
+            ],
+            [
+              1307,
+              720,
+              0,
+              0
+            ]
+          ],
+          "1239": [
+            [
+              1227,
+              662,
+              0,
+              0
+            ],
+            [
+              1253,
+              788,
+              0,
+              0
+            ]
+          ],
+          "1240": [
+            [
+              1292,
+              662,
+              49,
+              0
+            ],
+            [
+              1285,
+              827,
+              0,
+              0
+            ]
+          ],
+          "1241": [
+            [
+              1247,
+              437,
+              96,
+              0
+            ],
+            [
+              1225,
+              659,
+              0,
+              0
+            ]
+          ],
+          "1242": [
+            [
+              1033,
+              376,
+              99,
+              0
+            ],
+            [
+              1021,
+              642,
+              0,
+              0
+            ]
+          ],
+          "1243": [
+            [
+              1062,
+              273,
+              92,
+              0
+            ],
+            [
+              1042,
+              524,
+              0,
+              0
+            ]
+          ],
+          "1244": [
+            [
+              927,
+              188,
+              0,
+              0
+            ],
+            [
+              943,
+              434,
+              0,
+              0
+            ]
+          ],
+          "1245": [
+            [
+              909,
+              174,
+              0,
+              0
+            ],
+            [
+              870,
+              320,
+              0,
+              0
+            ]
+          ],
+          "1246": [
+            [
+              872,
+              193,
+              0,
+              0
+            ],
+            [
+              831,
+              322,
+              0,
+              0
+            ]
+          ],
+          "1247": [
+            [
+              865,
+              179,
+              0,
+              0
+            ],
+            [
+              776,
+              285,
+              0,
+              0
+            ]
+          ],
+          "1248": [
+            [
+              855,
+              192,
+              0,
+              0
+            ],
+            [
+              703,
+              224,
+              0,
+              0
+            ]
+          ],
+          "1249": [
+            [
+              853,
+              124,
+              0,
+              0
+            ],
+            [
+              637,
+              80,
+              0,
+              0
+            ]
+          ],
+          "1250": [
+            [
+              789,
+              190,
+              0,
+              0
+            ],
+            [
+              620,
+              0,
+              0,
+              0
+            ]
+          ],
+          "1251": [
+            [
+              741,
+              187,
+              0,
+              0
+            ],
+            [
+              679,
+              0,
+              0,
+              0
+            ]
+          ],
+          "1252": [
+            [
+              618,
+              102,
+              0,
+              0
+            ],
+            [
+              748,
+              30,
+              0,
+              0
+            ]
+          ],
+          "1253": [
+            [
+              532,
+              0,
+              0,
+              0
+            ],
+            [
+              797,
+              20,
+              0,
+              0
+            ]
+          ],
+          "1254": [
+            [
+              839,
+              164,
+              0,
+              0
+            ],
+            [
+              731,
+              0,
+              0,
+              0
+            ]
+          ],
+          "1255": [
+            [
+              996,
+              316,
+              0,
+              0
+            ],
+            [
+              618,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "R_jump": {
+        "bounds": [
+          1948,
+          1975
+        ],
+        "summary": {
+          "before": {
+            "sum_across_frames": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max_per_bin": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "peak_far": 0,
+            "peak_far_frame": null,
+            "frames_any_over_45_mm": 0,
+            "frames_any_over_310_mm": 0
+          },
+          "after": {
+            "sum_across_frames": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max_per_bin": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "peak_far": 0,
+            "peak_far_frame": null,
+            "frames_any_over_45_mm": 0,
+            "frames_any_over_310_mm": 0
+          }
+        },
+        "frames_with_crossings": {}
+      },
+      "L_jump": {
+        "bounds": [
+          1948,
+          1975
+        ],
+        "summary": {
+          "before": {
+            "sum_across_frames": [
+              45044,
+              30841,
+              737,
+              71
+            ],
+            "max_per_bin": [
+              2279,
+              2082,
+              177,
+              27
+            ],
+            "peak_far": 190,
+            "peak_far_frame": 1955,
+            "frames_any_over_45_mm": 28,
+            "frames_any_over_310_mm": 8
+          },
+          "after": {
+            "sum_across_frames": [
+              43034,
+              36945,
+              416,
+              49
+            ],
+            "max_per_bin": [
+              2224,
+              2664,
+              120,
+              19
+            ],
+            "peak_far": 136,
+            "peak_far_frame": 1955,
+            "frames_any_over_45_mm": 28,
+            "frames_any_over_310_mm": 6
+          }
+        },
+        "frames_with_crossings": {
+          "1948": [
+            [
+              1809,
+              1243,
+              0,
+              0
+            ],
+            [
+              1668,
+              1496,
+              0,
+              0
+            ]
+          ],
+          "1949": [
+            [
+              2048,
+              1686,
+              0,
+              0
+            ],
+            [
+              1887,
+              1770,
+              0,
+              0
+            ]
+          ],
+          "1950": [
+            [
+              2125,
+              1965,
+              0,
+              0
+            ],
+            [
+              1982,
+              2084,
+              0,
+              0
+            ]
+          ],
+          "1951": [
+            [
+              2199,
+              2041,
+              0,
+              0
+            ],
+            [
+              2052,
+              2195,
+              0,
+              0
+            ]
+          ],
+          "1952": [
+            [
+              2118,
+              1977,
+              48,
+              0
+            ],
+            [
+              2007,
+              2268,
+              0,
+              0
+            ]
+          ],
+          "1953": [
+            [
+              2124,
+              1959,
+              126,
+              8
+            ],
+            [
+              2062,
+              2393,
+              78,
+              0
+            ]
+          ],
+          "1954": [
+            [
+              2213,
+              1995,
+              170,
+              10
+            ],
+            [
+              2204,
+              2333,
+              96,
+              12
+            ]
+          ],
+          "1955": [
+            [
+              2141,
+              1934,
+              177,
+              13
+            ],
+            [
+              2201,
+              2381,
+              120,
+              16
+            ]
+          ],
+          "1956": [
+            [
+              2157,
+              1933,
+              145,
+              13
+            ],
+            [
+              2203,
+              2394,
+              92,
+              19
+            ]
+          ],
+          "1957": [
+            [
+              2207,
+              1980,
+              60,
+              0
+            ],
+            [
+              2209,
+              2510,
+              30,
+              0
+            ]
+          ],
+          "1958": [
+            [
+              2262,
+              2082,
+              7,
+              0
+            ],
+            [
+              2224,
+              2664,
+              0,
+              0
+            ]
+          ],
+          "1959": [
+            [
+              2279,
+              1829,
+              0,
+              0
+            ],
+            [
+              2172,
+              2242,
+              0,
+              0
+            ]
+          ],
+          "1960": [
+            [
+              2240,
+              1625,
+              0,
+              0
+            ],
+            [
+              2088,
+              2076,
+              0,
+              0
+            ]
+          ],
+          "1961": [
+            [
+              2188,
+              1414,
+              4,
+              27
+            ],
+            [
+              2055,
+              1833,
+              0,
+              2
+            ]
+          ],
+          "1962": [
+            [
+              2114,
+              986,
+              0,
+              0
+            ],
+            [
+              1906,
+              1325,
+              0,
+              0
+            ]
+          ],
+          "1963": [
+            [
+              1831,
+              720,
+              0,
+              0
+            ],
+            [
+              1616,
+              713,
+              0,
+              0
+            ]
+          ],
+          "1964": [
+            [
+              1682,
+              518,
+              0,
+              0
+            ],
+            [
+              1411,
+              471,
+              0,
+              0
+            ]
+          ],
+          "1965": [
+            [
+              1160,
+              65,
+              0,
+              0
+            ],
+            [
+              1145,
+              83,
+              0,
+              0
+            ]
+          ],
+          "1966": [
+            [
+              792,
+              47,
+              0,
+              0
+            ],
+            [
+              801,
+              122,
+              0,
+              0
+            ]
+          ],
+          "1967": [
+            [
+              810,
+              112,
+              0,
+              0
+            ],
+            [
+              781,
+              180,
+              0,
+              0
+            ]
+          ],
+          "1968": [
+            [
+              836,
+              160,
+              0,
+              0
+            ],
+            [
+              804,
+              240,
+              0,
+              0
+            ]
+          ],
+          "1969": [
+            [
+              799,
+              241,
+              0,
+              0
+            ],
+            [
+              776,
+              352,
+              0,
+              0
+            ]
+          ],
+          "1970": [
+            [
+              817,
+              315,
+              0,
+              0
+            ],
+            [
+              796,
+              423,
+              0,
+              0
+            ]
+          ],
+          "1971": [
+            [
+              794,
+              449,
+              0,
+              0
+            ],
+            [
+              759,
+              532,
+              0,
+              0
+            ]
+          ],
+          "1972": [
+            [
+              867,
+              446,
+              0,
+              0
+            ],
+            [
+              841,
+              503,
+              0,
+              0
+            ]
+          ],
+          "1973": [
+            [
+              836,
+              448,
+              0,
+              0
+            ],
+            [
+              826,
+              514,
+              0,
+              0
+            ]
+          ],
+          "1974": [
+            [
+              808,
+              366,
+              0,
+              0
+            ],
+            [
+              781,
+              432,
+              0,
+              0
+            ]
+          ],
+          "1975": [
+            [
+              788,
+              305,
+              0,
+              0
+            ],
+            [
+              777,
+              416,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "R_approach": {
+        "bounds": [
+          2210,
+          2235
+        ],
+        "summary": {
+          "before": {
+            "sum_across_frames": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max_per_bin": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "peak_far": 0,
+            "peak_far_frame": null,
+            "frames_any_over_45_mm": 0,
+            "frames_any_over_310_mm": 0
+          },
+          "after": {
+            "sum_across_frames": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max_per_bin": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "peak_far": 0,
+            "peak_far_frame": null,
+            "frames_any_over_45_mm": 0,
+            "frames_any_over_310_mm": 0
+          }
+        },
+        "frames_with_crossings": {}
+      }
+    }
+  },
+  "tradeoff": "The revised right arm has a narrower minimum width than before at frame 1194, particularly at 45 percent of humerus length. Its extended shoulder section also loses signed volume near frame 152. The largest gains in width and area occur on the armored left side.",
+  "fresh_sections_frame_1194": {
+    "note": "For an independent check of the narrow right arm at frame 1194, cast new radial rays on the posed surface in planes perpendicular to the moving humerus. This samples the current cross sections instead of following the resting polygons.",
+    "fractions": [
+      0.4,
+      0.425,
+      0.45,
+      0.475,
+      0.5
+    ],
+    "rest": {
+      "missed_rays": 0,
+      "narrow_mm": [
+        270.828125,
+        272.859436,
+        273.9906921,
+        273.7928772,
+        273.1176147
+      ],
+      "wide_mm": [
+        362.5426331,
+        361.6313477,
+        361.0950928,
+        359.7897339,
+        361.164093
+      ]
+    },
+    "before": {
+      "missed_rays": 0,
+      "narrow_mm": [
+        209.1722717,
+        203.4877014,
+        199.2900085,
+        197.9841003,
+        198.6456146
+      ],
+      "wide_mm": [
+        335.92099,
+        336.844696,
+        338.4230652,
+        340.583374,
+        342.1910095
+      ]
+    },
+    "after": {
+      "missed_rays": 0,
+      "narrow_mm": [
+        196.348526,
+        190.8351135,
+        187.7409515,
+        187.0444183,
+        188.5112305
+      ],
+      "wide_mm": [
+        321.5068665,
+        323.0223083,
+        326.2720642,
+        330.6605835,
+        331.6354675
+      ]
+    }
+  },
+  "free_hand_checks": {
+    "method": "For the 76 integer frames with redistributed arm roll, compare signed clearances of vertices with greater than 90 percent original hand influence against the planned decks and vault blocks. These use axis-aligned spans from summit/Timing.json extruded downward. Positive means outside. For the final approach, also test triangles dominated by the upper arm, deltoid, elbow, forearm and hand together. Count intersections more than 310 mm apart in the rest pose, within this region or against other body and clothing triangles. These limited checks exclude every other environmental detail. Results are ordered before, then after.",
+    "summary": {
+      "R154": {
+        "before": {
+          "min_clearance_mm": 6.1343,
+          "at_frame": 154
+        },
+        "after": {
+          "min_clearance_mm": 6.1342,
+          "at_frame": 154
+        }
+      },
+      "L1234": {
+        "before": {
+          "min_clearance_mm": 5.9635,
+          "at_frame": 1234
+        },
+        "after": {
+          "min_clearance_mm": 5.9635,
+          "at_frame": 1234
+        }
+      },
+      "R2210": {
+        "before": {
+          "min_clearance_mm": 352.308,
+          "at_frame": 2235,
+          "full_arm_peak_distant_pairs": 0
+        },
+        "after": {
+          "min_clearance_mm": 352.4032,
+          "at_frame": 2235,
+          "full_arm_peak_distant_pairs": 0
+        }
+      }
+    },
+    "frames": {
+      "R154": {
+        "154": {
+          "min_clearance_mm": [
+            6.1343,
+            6.1342
+          ]
+        },
+        "155": {
+          "min_clearance_mm": [
+            15.1255,
+            15.1254
+          ]
+        },
+        "156": {
+          "min_clearance_mm": [
+            27.4878,
+            27.4878
+          ]
+        },
+        "157": {
+          "min_clearance_mm": [
+            42.7802,
+            42.7803
+          ]
+        },
+        "158": {
+          "min_clearance_mm": [
+            57.9232,
+            57.9231
+          ]
+        },
+        "159": {
+          "min_clearance_mm": [
+            66.1631,
+            66.1631
+          ]
+        },
+        "160": {
+          "min_clearance_mm": [
+            69.3284,
+            69.3283
+          ]
+        },
+        "161": {
+          "min_clearance_mm": [
+            65.7477,
+            65.7477
+          ]
+        },
+        "162": {
+          "min_clearance_mm": [
+            62.3951,
+            62.3951
+          ]
+        },
+        "163": {
+          "min_clearance_mm": [
+            67.2085,
+            67.2084
+          ]
+        },
+        "164": {
+          "min_clearance_mm": [
+            73.1469,
+            73.1469
+          ]
+        },
+        "165": {
+          "min_clearance_mm": [
+            76.9396,
+            76.9397
+          ]
+        },
+        "166": {
+          "min_clearance_mm": [
+            75.7358,
+            75.7358
+          ]
+        },
+        "167": {
+          "min_clearance_mm": [
+            67.9866,
+            67.9866
+          ]
+        },
+        "168": {
+          "min_clearance_mm": [
+            77.8892,
+            77.8892
+          ]
+        },
+        "169": {
+          "min_clearance_mm": [
+            97.132,
+            97.1319
+          ]
+        },
+        "170": {
+          "min_clearance_mm": [
+            126.478,
+            126.4781
+          ]
+        },
+        "171": {
+          "min_clearance_mm": [
+            177.9334,
+            177.9332
+          ]
+        },
+        "172": {
+          "min_clearance_mm": [
+            241.9287,
+            241.9289
+          ]
+        },
+        "173": {
+          "min_clearance_mm": [
+            325.7906,
+            325.7905
+          ]
+        },
+        "174": {
+          "min_clearance_mm": [
+            418.5512,
+            418.5511
+          ]
+        },
+        "175": {
+          "min_clearance_mm": [
+            511.1475,
+            511.1476
+          ]
+        },
+        "176": {
+          "min_clearance_mm": [
+            604.0366,
+            604.0365
+          ]
+        },
+        "177": {
+          "min_clearance_mm": [
+            696.9005,
+            696.9005
+          ]
+        },
+        "178": {
+          "min_clearance_mm": [
+            783.174,
+            783.1739
+          ]
+        }
+      },
+      "L1234": {
+        "1234": {
+          "min_clearance_mm": [
+            5.9635,
+            5.9635
+          ]
+        },
+        "1235": {
+          "min_clearance_mm": [
+            15.2594,
+            15.2594
+          ]
+        },
+        "1236": {
+          "min_clearance_mm": [
+            28.6665,
+            28.6664
+          ]
+        },
+        "1237": {
+          "min_clearance_mm": [
+            45.0014,
+            45.0013
+          ]
+        },
+        "1238": {
+          "min_clearance_mm": [
+            61.1885,
+            61.1885
+          ]
+        },
+        "1239": {
+          "min_clearance_mm": [
+            68.9655,
+            68.9653
+          ]
+        },
+        "1240": {
+          "min_clearance_mm": [
+            70.8238,
+            70.8239
+          ]
+        },
+        "1241": {
+          "min_clearance_mm": [
+            65.4577,
+            65.4579
+          ]
+        },
+        "1242": {
+          "min_clearance_mm": [
+            60.8706,
+            60.8706
+          ]
+        },
+        "1243": {
+          "min_clearance_mm": [
+            64.9603,
+            64.9604
+          ]
+        },
+        "1244": {
+          "min_clearance_mm": [
+            70.7503,
+            70.7503
+          ]
+        },
+        "1245": {
+          "min_clearance_mm": [
+            74.7028,
+            74.7029
+          ]
+        },
+        "1246": {
+          "min_clearance_mm": [
+            73.8266,
+            73.8266
+          ]
+        },
+        "1247": {
+          "min_clearance_mm": [
+            66.4673,
+            66.4672
+          ]
+        },
+        "1248": {
+          "min_clearance_mm": [
+            76.6173,
+            76.6173
+          ]
+        },
+        "1249": {
+          "min_clearance_mm": [
+            95.9969,
+            95.997
+          ]
+        },
+        "1250": {
+          "min_clearance_mm": [
+            125.7416,
+            125.7415
+          ]
+        },
+        "1251": {
+          "min_clearance_mm": [
+            177.4691,
+            177.4691
+          ]
+        },
+        "1252": {
+          "min_clearance_mm": [
+            241.6358,
+            241.6358
+          ]
+        },
+        "1253": {
+          "min_clearance_mm": [
+            325.9304,
+            325.9304
+          ]
+        },
+        "1254": {
+          "min_clearance_mm": [
+            418.8309,
+            418.8309
+          ]
+        },
+        "1255": {
+          "min_clearance_mm": [
+            510.9253,
+            510.9253
+          ]
+        },
+        "1256": {
+          "min_clearance_mm": [
+            600.7385,
+            600.7385
+          ]
+        },
+        "1257": {
+          "min_clearance_mm": [
+            688.652,
+            688.652
+          ]
+        },
+        "1258": {
+          "min_clearance_mm": [
+            776.7487,
+            776.7487
+          ]
+        }
+      },
+      "R2210": {
+        "2210": {
+          "min_clearance_mm": [
+            3137.5606,
+            3138.2029
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2211": {
+          "min_clearance_mm": [
+            3091.4729,
+            3093.8206
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2212": {
+          "min_clearance_mm": [
+            3050.5445,
+            3056.0203
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2213": {
+          "min_clearance_mm": [
+            3013.7374,
+            3023.315
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2214": {
+          "min_clearance_mm": [
+            2979.4741,
+            2988.3642
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2215": {
+          "min_clearance_mm": [
+            2946.0664,
+            2940.1753
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2216": {
+          "min_clearance_mm": [
+            2906.2781,
+            2889.3733
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2217": {
+          "min_clearance_mm": [
+            2859.1077,
+            2837.9033
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2218": {
+          "min_clearance_mm": [
+            2810.6012,
+            2785.1543
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2219": {
+          "min_clearance_mm": [
+            2759.8314,
+            2732.6357
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2220": {
+          "min_clearance_mm": [
+            2706.5301,
+            2676.3201
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2221": {
+          "min_clearance_mm": [
+            2646.3251,
+            2613.1501
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2222": {
+          "min_clearance_mm": [
+            2576.4477,
+            2539.8374
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2223": {
+          "min_clearance_mm": [
+            2493.1839,
+            2452.4243
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2224": {
+          "min_clearance_mm": [
+            2390.8634,
+            2347.1518
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2225": {
+          "min_clearance_mm": [
+            2263.0286,
+            2223.4974
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2226": {
+          "min_clearance_mm": [
+            2118.7665,
+            2085.232
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2227": {
+          "min_clearance_mm": [
+            1959.8643,
+            1927.2143
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2228": {
+          "min_clearance_mm": [
+            1798.187,
+            1758.484
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2229": {
+          "min_clearance_mm": [
+            1623.5547,
+            1582.7997
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2230": {
+          "min_clearance_mm": [
+            1428.5375,
+            1394.8811
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2231": {
+          "min_clearance_mm": [
+            1215.109,
+            1192.6596
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2232": {
+          "min_clearance_mm": [
+            978.296,
+            978.1289
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2233": {
+          "min_clearance_mm": [
+            746.5599,
+            744.9907
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2234": {
+          "min_clearance_mm": [
+            532.306,
+            530.7443
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        },
+        "2235": {
+          "min_clearance_mm": [
+            352.308,
+            352.4032
+          ],
+          "all_arm_pairs_over_310_mm": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

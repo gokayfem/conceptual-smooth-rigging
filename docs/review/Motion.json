@@ -1,0 +1,1250 @@
+{
+  "before_sha256": "03ec1ddd23b18efddaae694cea857b8922fa43a65c763cc4bd20305713721e90",
+  "after_sha256": "e3cc916db827acbc9c6cbade43d0f8e5357f66af3286c45122a04d5efef0a58c",
+  "integer_frames": 2400,
+  "fps": 60,
+  "changed_integer_poses": 138,
+  "arm_adjusted_frames": 76,
+  "unchanged_bones": [
+    "Pelvis",
+    "Lumbar",
+    "Chest",
+    "Neck",
+    "Head",
+    "Mandible",
+    "Collar.R",
+    "Femur.R",
+    "Tibia.R",
+    "Patella.R",
+    "Glute.R",
+    "Collar.L",
+    "Femur.L",
+    "Tibia.L",
+    "Patella.L",
+    "Glute.L"
+  ],
+  "contacts": {
+    "R fist": {
+      "frames": 121,
+      "transform_max_change": 0.0
+    },
+    "L fist": {
+      "frames": 48,
+      "transform_max_change": 0.0
+    },
+    "R foot": {
+      "frames": 727,
+      "transform_max_change": 0.0
+    },
+    "L foot": {
+      "frames": 738,
+      "transform_max_change": 0.0
+    }
+  },
+  "bone_head_error_mm": {
+    "integer": {
+      "max_mm": 0.000298,
+      "bone": "Hand.R",
+      "frame": 2225.0,
+      "sample_count": 172
+    },
+    "half": {
+      "max_mm": 0.000358,
+      "bone": "Hand.R",
+      "frame": 2222.5,
+      "sample_count": 169
+    },
+    "all_samples": {
+      "max_mm": 0.028873,
+      "bone": "Hand.R",
+      "frame": 2229.0625,
+      "sample_count": 2707
+    }
+  },
+  "method": [
+    "The edited intervals redistribute part of the arm roll after releasing the vault or before the final landing. Upper arms, forearms, hand and elbow helper bones follow eased angular offsets around their rest axes. The deltoid follows its original motion. Child channels counteract their parent's added roll. The hand's absolute roll is preserved during vault releases. The unsupported right hand turns earlier during the final leap.",
+    "This adjustment is an artistic decision about the timing. Bone center trajectories, torso motion and event timing define what to preserve. The signed axial increment projects the rotation vector between adjacent samples onto the long rest axis, measured in the moving frame of the chest for arms or pelvis for legs. Deltoids use the upper-arm axis and auxiliary elbows use the shoulder-to-wrist direction. Extremes report the largest absolute increment with sign retained. The full angular change also includes swing.",
+    "Angles and transforms use native poses over 2,400 integer frames. Bone head displacement tests only the edited neighborhoods. Samples were spaced 1/16 frame apart, including between the edited 1/8-frame arm keys. A transform change of zero means all 16 matrix entries match.",
+    "Contact labels come from summit/Timing.json. Identical planted bone matrices preserve the skeletal targets. Surface contacts, self-intersection and deforming mixed-weight geometry require separate checks.",
+    "This report uses the reopened final project. The neck, trunk and thigh motion are unchanged. The final project also limits excessive free ankle roll separately. Bone head tests of both files cover frames 118 to 185, 1198 to 1266 and 2206 to 2240.",
+    "The event measure for shoulder twist projects the relative humerus-to-deltoid rotation onto the humerus longitudinal axis using swing\u2013twist decomposition. It shows the largest signed twist magnitude reached in the event and uses angles wrapped to a single turn."
+  ],
+  "whole_sequence": {
+    "Humerus.R": {
+      "before": {
+        "axial_peak": {
+          "degrees_per_frame": 11.63217,
+          "first_frame": 172
+        },
+        "axial_rms": 1.860795,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": -3.91096,
+          "middle_frame": 2235
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 14.134861,
+          "first_frame": 172
+        }
+      },
+      "after": {
+        "axial_peak": {
+          "degrees_per_frame": -9.287623,
+          "first_frame": 113
+        },
+        "axial_rms": 1.768212,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": -3.14405,
+          "middle_frame": 2233
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 12.582391,
+          "first_frame": 1946
+        }
+      }
+    },
+    "Ulna.R": {
+      "before": {
+        "axial_peak": {
+          "degrees_per_frame": 18.330417,
+          "first_frame": 2231
+        },
+        "axial_rms": 1.715133,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": -5.629412,
+          "middle_frame": 2235
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 21.174849,
+          "first_frame": 2232
+        }
+      },
+      "after": {
+        "axial_peak": {
+          "degrees_per_frame": 9.173751,
+          "first_frame": 2227
+        },
+        "axial_rms": 1.577453,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": 2.905219,
+          "middle_frame": 2225
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 14.922517,
+          "first_frame": 2233
+        }
+      }
+    },
+    "Hand.R": {
+      "before": {
+        "axial_peak": {
+          "degrees_per_frame": 17.431327,
+          "first_frame": 2231
+        },
+        "axial_rms": 1.379012,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": -6.081439,
+          "middle_frame": 2235
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 20.147822,
+          "first_frame": 2232
+        }
+      },
+      "after": {
+        "axial_peak": {
+          "degrees_per_frame": 8.742412,
+          "first_frame": 2228
+        },
+        "axial_rms": 1.231205,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": -2.986224,
+          "middle_frame": 2235
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 14.77029,
+          "first_frame": 2234
+        }
+      }
+    },
+    "Deltoid.R": {
+      "before": {
+        "axial_peak": {
+          "degrees_per_frame": 3.362937,
+          "first_frame": 2233
+        },
+        "axial_rms": 0.549326,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": 1.28598,
+          "middle_frame": 2230
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 5.958227,
+          "first_frame": 2231
+        }
+      },
+      "after": {
+        "axial_peak": {
+          "degrees_per_frame": 3.362945,
+          "first_frame": 2233
+        },
+        "axial_rms": 0.549326,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": 1.285999,
+          "middle_frame": 2230
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 5.958223,
+          "first_frame": 2231
+        }
+      }
+    },
+    "Elbow.R": {
+      "before": {
+        "axial_peak": {
+          "degrees_per_frame": 14.295218,
+          "first_frame": 2230
+        },
+        "axial_rms": 1.931231,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": -4.790758,
+          "middle_frame": 2235
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 16.182893,
+          "first_frame": 2231
+        }
+      },
+      "after": {
+        "axial_peak": {
+          "degrees_per_frame": 8.50993,
+          "first_frame": 2229
+        },
+        "axial_rms": 1.841563,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": 2.62414,
+          "middle_frame": 2225
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 13.169595,
+          "first_frame": 1191
+        }
+      }
+    },
+    "Femur.R": {
+      "before": {
+        "axial_peak": {
+          "degrees_per_frame": 5.816604,
+          "first_frame": 1218
+        },
+        "axial_rms": 1.506899,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": -1.558081,
+          "middle_frame": 138
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 14.749091,
+          "first_frame": 137
+        }
+      },
+      "after": {
+        "axial_peak": {
+          "degrees_per_frame": 5.816604,
+          "first_frame": 1218
+        },
+        "axial_rms": 1.506899,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": -1.558081,
+          "middle_frame": 138
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 14.749091,
+          "first_frame": 137
+        }
+      }
+    },
+    "Tibia.R": {
+      "before": {
+        "axial_peak": {
+          "degrees_per_frame": 5.968254,
+          "first_frame": 2230
+        },
+        "axial_rms": 0.840232,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": 1.517859,
+          "middle_frame": 139
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 15.285816,
+          "first_frame": 138
+        }
+      },
+      "after": {
+        "axial_peak": {
+          "degrees_per_frame": 5.968254,
+          "first_frame": 2230
+        },
+        "axial_rms": 0.840232,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": 1.517859,
+          "middle_frame": 139
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 15.285816,
+          "first_frame": 138
+        }
+      }
+    },
+    "Humerus.L": {
+      "before": {
+        "axial_peak": {
+          "degrees_per_frame": -11.628134,
+          "first_frame": 1252
+        },
+        "axial_rms": 1.746421,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": 2.453071,
+          "middle_frame": 1190
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 14.900158,
+          "first_frame": 1945
+        }
+      },
+      "after": {
+        "axial_peak": {
+          "degrees_per_frame": 9.266968,
+          "first_frame": 1193
+        },
+        "axial_rms": 1.66879,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": 2.453071,
+          "middle_frame": 1190
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 14.900158,
+          "first_frame": 1945
+        }
+      }
+    },
+    "Ulna.L": {
+      "before": {
+        "axial_peak": {
+          "degrees_per_frame": 7.157723,
+          "first_frame": 142
+        },
+        "axial_rms": 1.412384,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": -1.237198,
+          "middle_frame": 1248
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 14.609657,
+          "first_frame": 2180
+        }
+      },
+      "after": {
+        "axial_peak": {
+          "degrees_per_frame": 7.157723,
+          "first_frame": 142
+        },
+        "axial_rms": 1.396773,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": -1.126692,
+          "middle_frame": 678
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 14.609657,
+          "first_frame": 2180
+        }
+      }
+    },
+    "Hand.L": {
+      "before": {
+        "axial_peak": {
+          "degrees_per_frame": 6.740662,
+          "first_frame": 141
+        },
+        "axial_rms": 0.986542,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": 1.820908,
+          "middle_frame": 1235
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 15.096243,
+          "first_frame": 2180
+        }
+      },
+      "after": {
+        "axial_peak": {
+          "degrees_per_frame": 6.740662,
+          "first_frame": 141
+        },
+        "axial_rms": 0.986542,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": 1.820884,
+          "middle_frame": 1235
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 15.096243,
+          "first_frame": 2180
+        }
+      }
+    },
+    "Deltoid.L": {
+      "before": {
+        "axial_peak": {
+          "degrees_per_frame": 2.007727,
+          "first_frame": 1184
+        },
+        "axial_rms": 0.480647,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": -0.6742,
+          "middle_frame": 1946
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 5.414644,
+          "first_frame": 1944
+        }
+      },
+      "after": {
+        "axial_peak": {
+          "degrees_per_frame": 2.007727,
+          "first_frame": 1184
+        },
+        "axial_rms": 0.480647,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": -0.6742,
+          "middle_frame": 1946
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 5.414644,
+          "first_frame": 1944
+        }
+      }
+    },
+    "Elbow.L": {
+      "before": {
+        "axial_peak": {
+          "degrees_per_frame": -8.966168,
+          "first_frame": 1252
+        },
+        "axial_rms": 1.76035,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": -1.69065,
+          "middle_frame": 1248
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 13.127727,
+          "first_frame": 111
+        }
+      },
+      "after": {
+        "axial_peak": {
+          "degrees_per_frame": 7.701557,
+          "first_frame": 142
+        },
+        "axial_rms": 1.719618,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": 1.288874,
+          "middle_frame": 122
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 13.127727,
+          "first_frame": 111
+        }
+      }
+    },
+    "Femur.L": {
+      "before": {
+        "axial_peak": {
+          "degrees_per_frame": -5.563908,
+          "first_frame": 138
+        },
+        "axial_rms": 1.530707,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": 1.575997,
+          "middle_frame": 1218
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 14.689222,
+          "first_frame": 1217
+        }
+      },
+      "after": {
+        "axial_peak": {
+          "degrees_per_frame": -5.563908,
+          "first_frame": 138
+        },
+        "axial_rms": 1.530707,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": 1.575997,
+          "middle_frame": 1218
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 14.689222,
+          "first_frame": 1217
+        }
+      }
+    },
+    "Tibia.L": {
+      "before": {
+        "axial_peak": {
+          "degrees_per_frame": 5.301392,
+          "first_frame": 1202
+        },
+        "axial_rms": 0.791133,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": 1.569848,
+          "middle_frame": 1201
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 15.244862,
+          "first_frame": 1218
+        }
+      },
+      "after": {
+        "axial_peak": {
+          "degrees_per_frame": 5.301392,
+          "first_frame": 1202
+        },
+        "axial_rms": 0.791133,
+        "peak_change_of_axial_speed": {
+          "degrees_per_frame_squared": 1.569848,
+          "middle_frame": 1201
+        },
+        "full_rotation_peak": {
+          "degrees_per_frame": 15.244862,
+          "first_frame": 1218
+        }
+      }
+    }
+  },
+  "events": {
+    "right_release": {
+      "bounds_inclusive": [
+        153,
+        179
+      ],
+      "measurements": {
+        "Humerus.R": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": 11.63217,
+              "first_frame": 172
+            },
+            "axial_rms": 6.270426,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -1.959586,
+              "middle_frame": 177
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 14.134861,
+              "first_frame": 172
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": 6.664796,
+              "first_frame": 171
+            },
+            "axial_rms": 3.860404,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -1.132964,
+              "middle_frame": 175
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 10.415425,
+              "first_frame": 172
+            }
+          }
+        },
+        "Ulna.R": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": 5.480555,
+              "first_frame": 172
+            },
+            "axial_rms": 2.866169,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 1.237766,
+              "middle_frame": 168
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 8.591178,
+              "first_frame": 171
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": 4.144419,
+              "first_frame": 171
+            },
+            "axial_rms": 2.048102,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 0.950953,
+              "middle_frame": 167
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 7.834043,
+              "first_frame": 171
+            }
+          }
+        },
+        "Hand.R": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": 4.02414,
+              "first_frame": 171
+            },
+            "axial_rms": 1.900227,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -2.427987,
+              "middle_frame": 155
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 8.497056,
+              "first_frame": 159
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": 4.024155,
+              "first_frame": 171
+            },
+            "axial_rms": 1.900227,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -2.427973,
+              "middle_frame": 155
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 8.497067,
+              "first_frame": 159
+            }
+          }
+        },
+        "Deltoid.R": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": 0.56513,
+              "first_frame": 153
+            },
+            "axial_rms": 0.197524,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -0.121825,
+              "middle_frame": 156
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 2.495588,
+              "first_frame": 172
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": 0.565134,
+              "first_frame": 153
+            },
+            "axial_rms": 0.197524,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -0.121806,
+              "middle_frame": 156
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 2.495583,
+              "first_frame": 172
+            }
+          }
+        },
+        "Elbow.R": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": 8.969707,
+              "first_frame": 172
+            },
+            "axial_rms": 4.680895,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 1.690513,
+              "middle_frame": 168
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 10.786436,
+              "first_frame": 172
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": 5.83437,
+              "first_frame": 171
+            },
+            "axial_rms": 2.991424,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -1.086899,
+              "middle_frame": 175
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 8.629052,
+              "first_frame": 171
+            }
+          }
+        },
+        "Femur.R": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": -2.34022,
+              "first_frame": 168
+            },
+            "axial_rms": 1.434412,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 0.717564,
+              "middle_frame": 178
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 4.9341,
+              "first_frame": 172
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": -2.34022,
+              "first_frame": 168
+            },
+            "axial_rms": 1.434412,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 0.717564,
+              "middle_frame": 178
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 4.9341,
+              "first_frame": 172
+            }
+          }
+        },
+        "Tibia.R": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": -1.992255,
+              "first_frame": 177
+            },
+            "axial_rms": 1.235455,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -1.057675,
+              "middle_frame": 174
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 5.433794,
+              "first_frame": 161
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": -1.992255,
+              "first_frame": 177
+            },
+            "axial_rms": 1.235455,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -1.057675,
+              "middle_frame": 174
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 5.433794,
+              "first_frame": 161
+            }
+          }
+        }
+      },
+      "shoulder_twist_peak": {
+        "before": {
+          "degrees": -137.249783,
+          "frame": 165
+        },
+        "after": {
+          "degrees": -110.193058,
+          "frame": 160
+        }
+      }
+    },
+    "left_release": {
+      "bounds_inclusive": [
+        1233,
+        1259
+      ],
+      "measurements": {
+        "Humerus.L": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": -11.628134,
+              "first_frame": 1252
+            },
+            "axial_rms": 6.276252,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 1.939832,
+              "middle_frame": 1256
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 14.129527,
+              "first_frame": 1252
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": -6.668317,
+              "first_frame": 1251
+            },
+            "axial_rms": 3.863696,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 1.142184,
+              "middle_frame": 1255
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 10.410129,
+              "first_frame": 1252
+            }
+          }
+        },
+        "Ulna.L": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": -5.47425,
+              "first_frame": 1252
+            },
+            "axial_rms": 2.879339,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -1.237198,
+              "middle_frame": 1248
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 8.604804,
+              "first_frame": 1251
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": -4.13917,
+              "first_frame": 1251
+            },
+            "axial_rms": 2.060163,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -0.950819,
+              "middle_frame": 1247
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 7.849823,
+              "first_frame": 1251
+            }
+          }
+        },
+        "Hand.L": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": -4.024195,
+              "first_frame": 1251
+            },
+            "axial_rms": 1.887809,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 1.820908,
+              "middle_frame": 1235
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 8.52393,
+              "first_frame": 1239
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": -4.024187,
+              "first_frame": 1251
+            },
+            "axial_rms": 1.887808,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 1.820884,
+              "middle_frame": 1235
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 8.523944,
+              "first_frame": 1239
+            }
+          }
+        },
+        "Deltoid.L": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": -0.513045,
+              "first_frame": 1233
+            },
+            "axial_rms": 0.177833,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 0.113035,
+              "middle_frame": 1236
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 2.494651,
+              "first_frame": 1252
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": -0.513063,
+              "first_frame": 1233
+            },
+            "axial_rms": 0.177832,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 0.113007,
+              "middle_frame": 1236
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 2.494643,
+              "first_frame": 1252
+            }
+          }
+        },
+        "Elbow.L": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": -8.966168,
+              "first_frame": 1252
+            },
+            "axial_rms": 4.704003,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -1.69065,
+              "middle_frame": 1248
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 10.787315,
+              "first_frame": 1252
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": -5.832567,
+              "first_frame": 1251
+            },
+            "axial_rms": 3.008084,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 1.094038,
+              "middle_frame": 1255
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 8.641474,
+              "first_frame": 1251
+            }
+          }
+        },
+        "Femur.L": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": 2.341752,
+              "first_frame": 1248
+            },
+            "axial_rms": 1.429624,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -0.71608,
+              "middle_frame": 1258
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 4.936385,
+              "first_frame": 1252
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": 2.341752,
+              "first_frame": 1248
+            },
+            "axial_rms": 1.429624,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -0.71608,
+              "middle_frame": 1258
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 4.936385,
+              "first_frame": 1252
+            }
+          }
+        },
+        "Tibia.L": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": 1.986249,
+              "first_frame": 1257
+            },
+            "axial_rms": 1.235285,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 1.05434,
+              "middle_frame": 1254
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 5.435053,
+              "first_frame": 1241
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": 1.986249,
+              "first_frame": 1257
+            },
+            "axial_rms": 1.235285,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 1.05434,
+              "middle_frame": 1254
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 5.435053,
+              "first_frame": 1241
+            }
+          }
+        }
+      },
+      "shoulder_twist_peak": {
+        "before": {
+          "degrees": 137.250577,
+          "frame": 1245
+        },
+        "after": {
+          "degrees": 110.191376,
+          "frame": 1240
+        }
+      }
+    },
+    "last_approach": {
+      "bounds_inclusive": [
+        2209,
+        2236
+      ],
+      "measurements": {
+        "Humerus.R": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": 11.208649,
+              "first_frame": 2229
+            },
+            "axial_rms": 4.593088,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -3.91096,
+              "middle_frame": 2235
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 14.081227,
+              "first_frame": 2230
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": 8.15279,
+              "first_frame": 2229
+            },
+            "axial_rms": 3.841232,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -3.14405,
+              "middle_frame": 2233
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 11.457175,
+              "first_frame": 2230
+            }
+          }
+        },
+        "Ulna.R": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": 18.330417,
+              "first_frame": 2231
+            },
+            "axial_rms": 8.687818,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -5.629412,
+              "middle_frame": 2235
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 21.174849,
+              "first_frame": 2232
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": 9.173751,
+              "first_frame": 2227
+            },
+            "axial_rms": 6.250659,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 2.905219,
+              "middle_frame": 2225
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 14.922517,
+              "first_frame": 2233
+            }
+          }
+        },
+        "Hand.R": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": 17.431327,
+              "first_frame": 2231
+            },
+            "axial_rms": 8.328548,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -6.081439,
+              "middle_frame": 2235
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 20.147822,
+              "first_frame": 2232
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": 8.742412,
+              "first_frame": 2228
+            },
+            "axial_rms": 5.923257,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -2.986224,
+              "middle_frame": 2235
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 14.77029,
+              "first_frame": 2234
+            }
+          }
+        },
+        "Deltoid.R": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": 3.362937,
+              "first_frame": 2233
+            },
+            "axial_rms": 1.449791,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 1.28598,
+              "middle_frame": 2230
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 5.958227,
+              "first_frame": 2231
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": 3.362945,
+              "first_frame": 2233
+            },
+            "axial_rms": 1.449791,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 1.285999,
+              "middle_frame": 2230
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 5.958223,
+              "first_frame": 2231
+            }
+          }
+        },
+        "Elbow.R": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": 14.295218,
+              "first_frame": 2230
+            },
+            "axial_rms": 6.304127,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": -4.790758,
+              "middle_frame": 2235
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 16.182893,
+              "first_frame": 2231
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": 8.50993,
+              "first_frame": 2229
+            },
+            "axial_rms": 4.708039,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 2.62414,
+              "middle_frame": 2225
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 11.545645,
+              "first_frame": 2232
+            }
+          }
+        },
+        "Femur.R": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": -3.216597,
+              "first_frame": 2230
+            },
+            "axial_rms": 1.574414,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 0.592969,
+              "middle_frame": 2233
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 10.612262,
+              "first_frame": 2226
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": -3.216597,
+              "first_frame": 2230
+            },
+            "axial_rms": 1.574414,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 0.592969,
+              "middle_frame": 2233
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 10.612262,
+              "first_frame": 2226
+            }
+          }
+        },
+        "Tibia.R": {
+          "before": {
+            "axial_peak": {
+              "degrees_per_frame": 5.968254,
+              "first_frame": 2230
+            },
+            "axial_rms": 2.887518,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 1.17952,
+              "middle_frame": 2226
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 6.314941,
+              "first_frame": 2231
+            }
+          },
+          "after": {
+            "axial_peak": {
+              "degrees_per_frame": 5.968254,
+              "first_frame": 2230
+            },
+            "axial_rms": 2.887518,
+            "peak_change_of_axial_speed": {
+              "degrees_per_frame_squared": 1.17952,
+              "middle_frame": 2226
+            },
+            "full_rotation_peak": {
+              "degrees_per_frame": 6.314941,
+              "first_frame": 2231
+            }
+          }
+        }
+      },
+      "shoulder_twist_peak": {
+        "before": {
+          "degrees": 38.188196,
+          "frame": 2232
+        },
+        "after": {
+          "degrees": 51.681452,
+          "frame": 2230
+        }
+      }
+    }
+  }
+}

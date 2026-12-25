@@ -1,0 +1,8 @@
+{
+  "name": "conceptual-smooth-rigging",
+  "version": "0.1.0",
+  "description": "Design, repair and review an editable 3D performance. Check joint shape, contact with the set and camera views through the action.",
+  "author": { "name": "gokayfem" },
+  "repository": "https://github.com/gokayfem/conceptual-smooth-rigging",
+  "keywords": ["blender", "animation", "rigging", "agent-skills"]
+}

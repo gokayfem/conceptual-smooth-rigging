@@ -1,0 +1,230 @@
+[
+  {
+    "start_s": 17,
+    "end_s": 24,
+    "edition": "Original",
+    "worst_fraction_R_L": [
+      0.43589,
+      0.21926
+    ],
+    "worst_time_R_L": [
+      20.9,
+      21.533
+    ],
+    "femur_mm_range": [
+      511.34,
+      511.341
+    ],
+    "frames_tested": 210,
+    "frames_with_endpoint_outside_picture": 0
+  },
+  {
+    "start_s": 17,
+    "end_s": 24,
+    "edition": "Revised",
+    "worst_fraction_R_L": [
+      0.88254,
+      0.88138
+    ],
+    "worst_time_R_L": [
+      17.0,
+      23.983
+    ],
+    "femur_mm_range": [
+      511.34,
+      511.341
+    ],
+    "frames_tested": 420,
+    "frames_with_endpoint_outside_picture": 0
+  },
+  {
+    "start_s": 24,
+    "end_s": 31,
+    "edition": "Original",
+    "worst_fraction_R_L": [
+      0.63736,
+      0.58022
+    ],
+    "worst_time_R_L": [
+      30.967,
+      30.967
+    ],
+    "femur_mm_range": [
+      511.34,
+      511.341
+    ],
+    "frames_tested": 210,
+    "frames_with_endpoint_outside_picture": 0
+  },
+  {
+    "start_s": 24,
+    "end_s": 31,
+    "edition": "Revised",
+    "worst_fraction_R_L": [
+      0.85977,
+      0.93249
+    ],
+    "worst_time_R_L": [
+      30.983,
+      30.983
+    ],
+    "femur_mm_range": [
+      511.34,
+      511.341
+    ],
+    "frames_tested": 420,
+    "frames_with_endpoint_outside_picture": 0
+  },
+  {
+    "start_s": 47,
+    "end_s": 50,
+    "edition": "Original",
+    "worst_fraction_R_L": [
+      0.44657,
+      0.62921
+    ],
+    "worst_time_R_L": [
+      48.3,
+      48.3
+    ],
+    "femur_mm_range": [
+      507.079,
+      511.344
+    ],
+    "frames_tested": 90,
+    "frames_with_endpoint_outside_picture": 0
+  },
+  {
+    "start_s": 47,
+    "end_s": 50,
+    "edition": "Revised",
+    "worst_fraction_R_L": [
+      0.84602,
+      0.73209
+    ],
+    "worst_time_R_L": [
+      48.017,
+      48.067
+    ],
+    "femur_mm_range": [
+      507.079,
+      511.344
+    ],
+    "frames_tested": 180,
+    "frames_with_endpoint_outside_picture": 0
+  },
+  {
+    "start_s": 50,
+    "end_s": 56,
+    "edition": "Original",
+    "worst_fraction_R_L": [
+      0.46462,
+      0.83832
+    ],
+    "worst_time_R_L": [
+      53.667,
+      50.0
+    ],
+    "femur_mm_range": [
+      511.341,
+      511.345
+    ],
+    "frames_tested": 180,
+    "frames_with_endpoint_outside_picture": 0
+  },
+  {
+    "start_s": 50,
+    "end_s": 56,
+    "edition": "Revised",
+    "worst_fraction_R_L": [
+      0.92142,
+      0.94456
+    ],
+    "worst_time_R_L": [
+      55.983,
+      54.15
+    ],
+    "femur_mm_range": [
+      511.341,
+      511.345
+    ],
+    "frames_tested": 360,
+    "frames_with_endpoint_outside_picture": 0
+  },
+  {
+    "start_s": 56,
+    "end_s": 59,
+    "edition": "Original",
+    "worst_fraction_R_L": [
+      0.92945,
+      0.85941
+    ],
+    "worst_time_R_L": [
+      56.0,
+      56.333
+    ],
+    "femur_mm_range": [
+      510.584,
+      511.345
+    ],
+    "frames_tested": 90,
+    "frames_with_endpoint_outside_picture": 0
+  },
+  {
+    "start_s": 56,
+    "end_s": 59,
+    "edition": "Revised",
+    "worst_fraction_R_L": [
+      0.92713,
+      0.88131
+    ],
+    "worst_time_R_L": [
+      56.1,
+      56.283
+    ],
+    "femur_mm_range": [
+      510.522,
+      511.345
+    ],
+    "frames_tested": 180,
+    "frames_with_endpoint_outside_picture": 0
+  },
+  {
+    "start_s": 108.3,
+    "end_s": 111.8,
+    "edition": "Original",
+    "worst_fraction_R_L": [
+      0.33355,
+      0.74772
+    ],
+    "worst_time_R_L": [
+      110.0,
+      109.7
+    ],
+    "femur_mm_range": [
+      508.504,
+      511.34
+    ],
+    "frames_tested": 105,
+    "frames_with_endpoint_outside_picture": 105
+  },
+  {
+    "start_s": 107,
+    "end_s": 112,
+    "edition": "Revised",
+    "worst_fraction_R_L": [
+      0.94658,
+      0.71891
+    ],
+    "worst_time_R_L": [
+      107.5,
+      110.983
+    ],
+    "femur_mm_range": [
+      508.499,
+      511.341
+    ],
+    "frames_tested": 300,
+    "frames_with_endpoint_outside_picture": 0
+  }
+]

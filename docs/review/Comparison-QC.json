@@ -1,0 +1,25 @@
+{
+  "sha256": "af1a057ec433259344607c30778e48aced85e3858aae11488ecfa4b9beb5128e",
+  "frames_decoded": 1680,
+  "methods": "Frame indices start at zero. Luma tests use the central 384 by 170 image at one fifth scale. Large interframe differences include deliberate cuts. Low differences can reflect quiet holds. Neither test verifies anatomy.",
+  "large_interframe_mean_absolute_difference_over_19": [
+    [
+      720,
+      61.42
+    ],
+    [
+      960,
+      64.58
+    ],
+    [
+      1200,
+      72.24
+    ],
+    [
+      1440,
+      51.69
+    ]
+  ],
+  "near_black": [],
+  "quiet_hold_over_third_second": []
+}

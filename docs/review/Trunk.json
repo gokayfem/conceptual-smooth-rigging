@@ -1,0 +1,177 @@
+{
+  "method": "Frozen dressed rest rings. Ten axial sites, 72 rays. Minimum of two in-plane singular values fitted by least squares from each rest ring to the corresponding posed 3D ring. Unlike an area integral this detects squeezing in one direction even if the ring twists or bulges. It measures the strongest coherent compression in a linear fit, not anatomical volume or isolated defects. Large sample spacing, layer switches and nonplanar or folded surfaces make these screening estimates only. Neck sections can pass through the jaw or collar. Check the section spacing before interpreting widths.",
+  "regions": {
+    "abdomen": {
+      "from_bone": "Pelvis",
+      "to_bone": "Chest",
+      "sites": [
+        0.23,
+        0.96
+      ],
+      "longest_step_mm": 52.29875712407237,
+      "holes": 1,
+      "previous": {
+        "lowest": {
+          "value": 0.9347,
+          "frame": 2241,
+          "site": 10
+        },
+        "highest": {
+          "value": 1.0617,
+          "frame": 968,
+          "site": 10
+        }
+      },
+      "revised": {
+        "lowest": {
+          "value": 0.9347,
+          "frame": 2241,
+          "site": 10
+        },
+        "highest": {
+          "value": 1.0617,
+          "frame": 968,
+          "site": 10
+        }
+      }
+    },
+    "chest": {
+      "from_bone": "Chest",
+      "to_bone": "Neck",
+      "sites": [
+        0.05,
+        0.55
+      ],
+      "longest_step_mm": 338.9507282017887,
+      "holes": 3,
+      "previous": {
+        "lowest": {
+          "value": 0.8141,
+          "frame": 2189,
+          "site": 4
+        },
+        "highest": {
+          "value": 1.1215,
+          "frame": 978,
+          "site": 4
+        }
+      },
+      "revised": {
+        "lowest": {
+          "value": 0.8115,
+          "frame": 2252,
+          "site": 4
+        },
+        "highest": {
+          "value": 1.1225,
+          "frame": 978,
+          "site": 4
+        }
+      },
+      "warning": "Large jumps across rest layers. Exclude as a thickness test. Inspect rotations and triangle strain instead."
+    },
+    "neck": {
+      "from_bone": "Neck",
+      "to_bone": "Head",
+      "sites": [
+        0.05,
+        0.9
+      ],
+      "longest_step_mm": 236.7600880931067,
+      "holes": 0,
+      "previous": {
+        "lowest": {
+          "value": 0.6954,
+          "frame": 2311,
+          "site": 3
+        },
+        "highest": {
+          "value": 1.0934,
+          "frame": 2243,
+          "site": 4
+        }
+      },
+      "revised": {
+        "lowest": {
+          "value": 0.6954,
+          "frame": 2311,
+          "site": 3
+        },
+        "highest": {
+          "value": 1.0934,
+          "frame": 2243,
+          "site": 4
+        }
+      },
+      "warning": "Large jumps across rest layers. Exclude as a thickness test. Inspect rotations and triangle strain instead."
+    },
+    "R forearm & wrist": {
+      "from_bone": "Ulna.R",
+      "to_bone": "Hand.R",
+      "sites": [
+        0.3,
+        1.11
+      ],
+      "longest_step_mm": 40.64698855778849,
+      "holes": 0,
+      "previous": {
+        "lowest": {
+          "value": 0.8976,
+          "frame": 157,
+          "site": 9
+        },
+        "highest": {
+          "value": 1.0098,
+          "frame": 113,
+          "site": 10
+        }
+      },
+      "revised": {
+        "lowest": {
+          "value": 0.8983,
+          "frame": 157,
+          "site": 9
+        },
+        "highest": {
+          "value": 1.0098,
+          "frame": 113,
+          "site": 10
+        }
+      }
+    },
+    "L forearm & wrist": {
+      "from_bone": "Ulna.L",
+      "to_bone": "Hand.L",
+      "sites": [
+        0.3,
+        1.11
+      ],
+      "longest_step_mm": 40.06385921170142,
+      "holes": 0,
+      "previous": {
+        "lowest": {
+          "value": 0.8991,
+          "frame": 1974,
+          "site": 9
+        },
+        "highest": {
+          "value": 1.0105,
+          "frame": 1193,
+          "site": 10
+        }
+      },
+      "revised": {
+        "lowest": {
+          "value": 0.8991,
+          "frame": 1974,
+          "site": 9
+        },
+        "highest": {
+          "value": 1.0105,
+          "frame": 1193,
+          "site": 10
+        }
+      }
+    }
+  }
+}

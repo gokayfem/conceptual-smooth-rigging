@@ -1,0 +1,1183 @@
+{
+  "before_sha256": "03ec1ddd23b18efddaae694cea857b8922fa43a65c763cc4bd20305713721e90",
+  "after_sha256": "e3cc916db827acbc9c6cbade43d0f8e5357f66af3286c45122a04d5efef0a58c",
+  "body_points": 187399,
+  "triangles": 320000,
+  "zero_rest_area_triangles": 0,
+  "frame_range_inclusive": [
+    1,
+    2400
+  ],
+  "fps": 60,
+  "method": [
+    "Paired native Blender playback of circuit/Weir.blend and axis/Warrior.blend. Indexed body with costume. Separate meshes and hair are excluded.",
+    "For every rest triangle of positive area use the singular values of the mapping from orthonormal rest coordinates to posed 3D space. Report the fraction of total rest area with either stretch outside the interval. Bones are regions based on highest original mean vertex weight. Overlapping layers can each contribute area. These measures cannot distinguish inversion, self-contact or intentional compression.",
+    "Maximum seam residual is the largest distance between any two copies within a constrained group, or a target point and its interpolated edge position. Measures both seam plans and only those plans. Attribute each constraint to a target point's initial dominant group. Small residuals can reflect rounding in evaluated float32 positions as the actor moves away from the origin.",
+    "Integer frames only. An area metric is not a volume test. See separate limb studies for sampled thickness. Evaluated point IDs and the ordered triangle vertex indices were checked against the original mesh on every frame.",
+    "Paired point displacements compare vertices with combined head and jaw ownership above 95 percent on all frames, boot vertices below 130 mm at rest and hand ownership above 90 percent during declared contact only. These tests preserve existing placements and do not certify contact quality."
+  ],
+  "displacement_mm": {
+    "head": {
+      "frames": 2400,
+      "points": 12716,
+      "peak": 0.0,
+      "at_frame": null
+    },
+    "R foot": {
+      "frames": 727,
+      "points": 4834,
+      "peak": 1.5238,
+      "at_frame": 2241
+    },
+    "L foot": {
+      "frames": 738,
+      "points": 4875,
+      "peak": 0.592692,
+      "at_frame": 2243
+    },
+    "R fist": {
+      "frames": 121,
+      "points": 7972,
+      "peak": 0.0,
+      "at_frame": null
+    },
+    "L fist": {
+      "frames": 48,
+      "points": 7997,
+      "peak": 0.0,
+      "at_frame": null
+    }
+  },
+  "regions": {
+    "All": {
+      "surface_area_m2": 8.73525208656079,
+      "seam_checks": 23777,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 2.31668,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 8.814482,
+          "frame": 1953
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.22604,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.232817,
+          "frame": 1954
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2256
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 2.23232,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 8.837537,
+          "frame": 1954
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.21943,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.234987,
+          "frame": 1954
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2312
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 1894,
+      "frames_with_higher_outlier_area": 506
+    },
+    "Pelvis": {
+      "surface_area_m2": 0.7987174962233831,
+      "seam_checks": 3557,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 3.3234,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 14.27074,
+          "frame": 2241
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.45475,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 2.76172,
+          "frame": 2275
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2256
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 3.33452,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 13.915153,
+          "frame": 2307
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.45403,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 2.668071,
+          "frame": 2234
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2247
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 908,
+      "frames_with_higher_outlier_area": 1487
+    },
+    "Lumbar": {
+      "surface_area_m2": 0.46019191828741596,
+      "seam_checks": 2134,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 0.39263,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 9.767433,
+          "frame": 2306
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.02305,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 0.431542,
+          "frame": 2305
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2192
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 0.43251,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 9.800104,
+          "frame": 2306
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.02726,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 0.431542,
+          "frame": 2305
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2192
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 416,
+      "frames_with_higher_outlier_area": 1768
+    },
+    "Chest": {
+      "surface_area_m2": 0.8603280876727261,
+      "seam_checks": 2400,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 1.35315,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 5.990911,
+          "frame": 2194
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.16578,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.152229,
+          "frame": 2228
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2133
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 1.76025,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 6.111372,
+          "frame": 2194
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.22587,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.467577,
+          "frame": 1203
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2133
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 81,
+      "frames_with_higher_outlier_area": 2319
+    },
+    "Neck": {
+      "surface_area_m2": 0.0885040811428367,
+      "seam_checks": 104,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 8.56222,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 29.781109,
+          "frame": 1332
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.90462,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 10.501612,
+          "frame": 1332
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 1920
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 8.56222,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 29.781109,
+          "frame": 1332
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.90462,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 10.501612,
+          "frame": 1332
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 1920
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 0,
+      "frames_with_higher_outlier_area": 0
+    },
+    "Head": {
+      "surface_area_m2": 0.45495812664962865,
+      "seam_checks": 0,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 0.67922,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 5.368334,
+          "frame": 2311
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.05564,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.129845,
+          "frame": 1332
+        },
+        "paired_seam_or_edge_max_mm": null,
+        "frames_over_1mm": null
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 0.67922,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 5.368334,
+          "frame": 2311
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.05564,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.129845,
+          "frame": 1332
+        },
+        "paired_seam_or_edge_max_mm": null,
+        "frames_over_1mm": null
+      },
+      "frames_with_lower_outlier_area": 0,
+      "frames_with_higher_outlier_area": 0
+    },
+    "Mandible": {
+      "surface_area_m2": 0.04818569209695021,
+      "seam_checks": 0,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 0.35186,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 3.127956,
+          "frame": 2354
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.02174,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 0.333591,
+          "frame": 2352
+        },
+        "paired_seam_or_edge_max_mm": null,
+        "frames_over_1mm": null
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 0.35186,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 3.127956,
+          "frame": 2354
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.02174,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 0.333591,
+          "frame": 2352
+        },
+        "paired_seam_or_edge_max_mm": null,
+        "frames_over_1mm": null
+      },
+      "frames_with_lower_outlier_area": 0,
+      "frames_with_higher_outlier_area": 0
+    },
+    "Collar.R": {
+      "surface_area_m2": 0.03788776693302716,
+      "seam_checks": 0,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 0.29865,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 12.855211,
+          "frame": 123
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.02426,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.511641,
+          "frame": 121
+        },
+        "paired_seam_or_edge_max_mm": null,
+        "frames_over_1mm": null
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 0.29864,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 12.855211,
+          "frame": 123
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.02426,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.511641,
+          "frame": 121
+        },
+        "paired_seam_or_edge_max_mm": null,
+        "frames_over_1mm": null
+      },
+      "frames_with_lower_outlier_area": 1,
+      "frames_with_higher_outlier_area": 0
+    },
+    "Humerus.R": {
+      "surface_area_m2": 0.20728442547600906,
+      "seam_checks": 0,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 7.77112,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 44.660924,
+          "frame": 115
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.50148,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 4.559496,
+          "frame": 123
+        },
+        "paired_seam_or_edge_max_mm": null,
+        "frames_over_1mm": null
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 7.52675,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 43.730733,
+          "frame": 1953
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.47608,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 6.597598,
+          "frame": 122
+        },
+        "paired_seam_or_edge_max_mm": null,
+        "frames_over_1mm": null
+      },
+      "frames_with_lower_outlier_area": 1411,
+      "frames_with_higher_outlier_area": 238
+    },
+    "Ulna.R": {
+      "surface_area_m2": 0.5641342554069889,
+      "seam_checks": 2527,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 0.27065,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 4.538488,
+          "frame": 118
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.01643,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 0.616015,
+          "frame": 118
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2198
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 0.27183,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 4.538488,
+          "frame": 118
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.01648,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 0.616015,
+          "frame": 118
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2198
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 10,
+      "frames_with_higher_outlier_area": 40
+    },
+    "Hand.R": {
+      "surface_area_m2": 0.3646883159066737,
+      "seam_checks": 6,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 0.16744,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 8.121841,
+          "frame": 117
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.02265,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.770388,
+          "frame": 117
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.010444,
+          "frame": 2004
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 0.16867,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 8.121841,
+          "frame": 117
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.02275,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.770388,
+          "frame": 117
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.010444,
+          "frame": 2004
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 3,
+      "frames_with_higher_outlier_area": 47
+    },
+    "Femur.R": {
+      "surface_area_m2": 0.28735531507234235,
+      "seam_checks": 772,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 4.29798,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 19.755981,
+          "frame": 1953
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.3554,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.887015,
+          "frame": 2191
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015255,
+          "frame": 2297
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 4.35673,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 20.434068,
+          "frame": 1952
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.3633,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.942255,
+          "frame": 2191
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015255,
+          "frame": 2152
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 910,
+      "frames_with_higher_outlier_area": 1435
+    },
+    "Tibia.R": {
+      "surface_area_m2": 0.3718369298380853,
+      "seam_checks": 1387,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 2.40963,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 9.058347,
+          "frame": 2240
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.10756,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.113749,
+          "frame": 130
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2030
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 2.25274,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 8.611247,
+          "frame": 138
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.09159,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.20498,
+          "frame": 138
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2112
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 1919,
+      "frames_with_higher_outlier_area": 416
+    },
+    "Boot.R": {
+      "surface_area_m2": 0.33271719399070804,
+      "seam_checks": 2,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 0.58944,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 8.44578,
+          "frame": 1223
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.08559,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.957027,
+          "frame": 1221
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.0,
+          "frame": 1
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 0.3321,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 2.257948,
+          "frame": 1408
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.04182,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 0.718107,
+          "frame": 128
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.0,
+          "frame": 1
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 1965,
+      "frames_with_higher_outlier_area": 402
+    },
+    "Deltoid.R": {
+      "surface_area_m2": 0.12576728619206648,
+      "seam_checks": 0,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 3.39373,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 55.745547,
+          "frame": 2226
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.35986,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 17.295377,
+          "frame": 120
+        },
+        "paired_seam_or_edge_max_mm": null,
+        "frames_over_1mm": null
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 3.32765,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 55.235066,
+          "frame": 2226
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.28217,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 17.692532,
+          "frame": 120
+        },
+        "paired_seam_or_edge_max_mm": null,
+        "frames_over_1mm": null
+      },
+      "frames_with_lower_outlier_area": 537,
+      "frames_with_higher_outlier_area": 390
+    },
+    "Elbow.R": {
+      "surface_area_m2": 0.12082242678520609,
+      "seam_checks": 74,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 4.3349,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 38.949863,
+          "frame": 1955
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.07872,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 7.360007,
+          "frame": 1955
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015118,
+          "frame": 2391
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 4.06233,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 36.286977,
+          "frame": 1955
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.06416,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 4.524828,
+          "frame": 1955
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015118,
+          "frame": 2391
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 1132,
+      "frames_with_higher_outlier_area": 151
+    },
+    "Patella.R": {
+      "surface_area_m2": 0.22458634532477129,
+      "seam_checks": 1587,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 8.76899,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 20.834249,
+          "frame": 411
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.93335,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 2.60183,
+          "frame": 133
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2312
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 8.76899,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 20.834249,
+          "frame": 411
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.93335,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 2.60183,
+          "frame": 133
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2312
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 0,
+      "frames_with_higher_outlier_area": 0
+    },
+    "Glute.R": {
+      "surface_area_m2": 0.11618308212464161,
+      "seam_checks": 384,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 6.75402,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 30.148491,
+          "frame": 2230
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 1.00262,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 5.515703,
+          "frame": 148
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 1897
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 7.13649,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 28.645514,
+          "frame": 2229
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.99357,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 4.93925,
+          "frame": 145
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.01525,
+          "frame": 2051
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 632,
+      "frames_with_higher_outlier_area": 1603
+    },
+    "Collar.L": {
+      "surface_area_m2": 0.011544829075476345,
+      "seam_checks": 104,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 0.76105,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 14.360077,
+          "frame": 1205
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.06544,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.108232,
+          "frame": 1204
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015251,
+          "frame": 1947
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 0.76096,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 14.360077,
+          "frame": 1205
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.06545,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.108232,
+          "frame": 1204
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015251,
+          "frame": 1947
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 10,
+      "frames_with_higher_outlier_area": 1
+    },
+    "Humerus.L": {
+      "surface_area_m2": 0.19648168612697708,
+      "seam_checks": 553,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 7.92293,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 55.976198,
+          "frame": 1245
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.77912,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 9.780173,
+          "frame": 1244
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2328
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 4.43157,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 47.805188,
+          "frame": 122
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.37267,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 6.566065,
+          "frame": 1215
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 1967
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 2221,
+      "frames_with_higher_outlier_area": 179
+    },
+    "Ulna.L": {
+      "surface_area_m2": 0.5643804443577658,
+      "seam_checks": 2681,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 0.09096,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 3.829304,
+          "frame": 1198
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.0124,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 0.432503,
+          "frame": 1209
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2255
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 0.09116,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 3.829304,
+          "frame": 1198
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.01241,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 0.432503,
+          "frame": 1209
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2255
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 10,
+      "frames_with_higher_outlier_area": 15
+    },
+    "Hand.L": {
+      "surface_area_m2": 0.36359267150490676,
+      "seam_checks": 58,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 0.13816,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 8.387434,
+          "frame": 1198
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.01967,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.771297,
+          "frame": 1952
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015248,
+          "frame": 2110
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 0.13925,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 8.387434,
+          "frame": 1198
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.01976,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.771297,
+          "frame": 1952
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015248,
+          "frame": 2110
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 3,
+      "frames_with_higher_outlier_area": 21
+    },
+    "Femur.L": {
+      "surface_area_m2": 0.28710573740902284,
+      "seam_checks": 692,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 3.80051,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 17.613156,
+          "frame": 407
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.33295,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 2.235484,
+          "frame": 401
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2289
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 3.85679,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 18.396803,
+          "frame": 2242
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.34446,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 2.430357,
+          "frame": 403
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015254,
+          "frame": 1998
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 1094,
+      "frames_with_higher_outlier_area": 1146
+    },
+    "Tibia.L": {
+      "surface_area_m2": 0.37030131299157176,
+      "seam_checks": 1407,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 2.02012,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 8.419688,
+          "frame": 141
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.07704,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.257341,
+          "frame": 1217
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2296
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 1.9527,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 8.092142,
+          "frame": 1218
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.07465,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 1.433812,
+          "frame": 1217
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2296
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 1838,
+      "frames_with_higher_outlier_area": 538
+    },
+    "Boot.L": {
+      "surface_area_m2": 0.33302452750273825,
+      "seam_checks": 1,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 0.38959,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 8.520966,
+          "frame": 142
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.06471,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 2.84894,
+          "frame": 141
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.0,
+          "frame": 1
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 0.2614,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 2.935123,
+          "frame": 1054
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.03817,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 0.788348,
+          "frame": 1209
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.0,
+          "frame": 1
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 2084,
+      "frames_with_higher_outlier_area": 313
+    },
+    "Deltoid.L": {
+      "surface_area_m2": 0.6844131530309168,
+      "seam_checks": 1414,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 1.53454,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 23.215618,
+          "frame": 1242
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.17896,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 7.940029,
+          "frame": 1243
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2028
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 1.2761,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 17.658822,
+          "frame": 1242
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.197,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 5.555497,
+          "frame": 1243
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2028
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 2134,
+      "frames_with_higher_outlier_area": 265
+    },
+    "Elbow.L": {
+      "surface_area_m2": 0.11980108568374256,
+      "seam_checks": 86,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 1.52238,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 35.213369,
+          "frame": 1953
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.02909,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 3.513221,
+          "frame": 1954
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015207,
+          "frame": 1926
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 1.11271,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 35.044397,
+          "frame": 1954
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.02826,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 3.877215,
+          "frame": 1955
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015207,
+          "frame": 1926
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 1129,
+      "frames_with_higher_outlier_area": 668
+    },
+    "Patella.L": {
+      "surface_area_m2": 0.2251238996206601,
+      "seam_checks": 1497,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 7.91902,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 21.260284,
+          "frame": 414
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.61212,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 2.249106,
+          "frame": 1218
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2052
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 7.91902,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 21.260284,
+          "frame": 414
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.61212,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 2.249106,
+          "frame": 1218
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015259,
+          "frame": 2052
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 0,
+      "frames_with_higher_outlier_area": 0
+    },
+    "Glute.L": {
+      "surface_area_m2": 0.11533399413355139,
+      "seam_checks": 350,
+      "before": {
+        "mean_area_pct_outside_half_to_double": 5.50205,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 26.540865,
+          "frame": 1228
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.87022,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 6.565018,
+          "frame": 1227
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.01524,
+          "frame": 1981
+        },
+        "frames_over_1mm": 0
+      },
+      "after": {
+        "mean_area_pct_outside_half_to_double": 5.69291,
+        "peak_area_pct_outside_half_to_double": {
+          "value": 26.150236,
+          "frame": 1228
+        },
+        "mean_area_pct_outside_quarter_to_quadruple": 0.86294,
+        "peak_area_pct_outside_quarter_to_quadruple": {
+          "value": 6.55106,
+          "frame": 1225
+        },
+        "paired_seam_or_edge_max_mm": {
+          "value": 0.015256,
+          "frame": 2187
+        },
+        "frames_over_1mm": 0
+      },
+      "frames_with_lower_outlier_area": 554,
+      "frames_with_higher_outlier_area": 1595
+    }
+  }
+}
