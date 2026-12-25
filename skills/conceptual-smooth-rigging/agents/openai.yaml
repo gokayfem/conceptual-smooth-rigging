@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conceptual Smooth Rigging"
+  short_description: "Design, rig and test 3D motion from varied inputs"
+  default_prompt: "Use $conceptual-smooth-rigging to work from the material I have. Identify what it establishes and what needs designing, then build or repair the requested result. For a finished 3D film, prove the hardest sequence from two angles before extending it."
