@@ -1,5 +1,8 @@
 # Release files and verification
 
+> [!WARNING]
+> The MIT license does not cover the 3D models, textures, animation or audio in `Warrior.blend` and `Weir.blend`, or the gallery and release media. Before reusing, redistributing or selling these assets, check their individual licenses. If no terms are listed, ask the rights holder for permission.
+
 [Release v0.1.0](https://github.com/gokayfem/conceptual-smooth-rigging/releases/tag/v0.1.0) contains two editable Blender scenes, three silent videos, an additional scored edition, the skill ZIP and checksums. Each Blender scene includes an audio strip from the source project. Mute the sequencer strip for silent playback in Blender.
 
 Use [SHA256SUMS](SHA256SUMS) from this tag to check the downloads. Run this inside the checkout with the six original downloads in the `downloads` directory.

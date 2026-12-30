@@ -4,6 +4,13 @@
 
 Use this skill to **create a scene from a brief, turn a reference into editable motion, or repair a rig that loses its shape**. It guides your agent through character modeling, movement, contact with scenery and checks across the whole action.
 
+The original code, prompts and documentation are available under the [MIT License](LICENSE). Bundled tools retain their own license notices.
+
+> [!WARNING]
+> The MIT license does not cover the 3D models, textures, animation or audio in `Warrior.blend` and `Weir.blend`, or the gallery and release media. Before reusing, redistributing or selling these assets, check their individual licenses. If no terms are listed, ask the rights holder for permission.
+>
+> **External AI models and weights** have separate terms. For example, [GVHMR](https://github.com/zju3dv/GVHMR/blob/main/LICENSE) excludes commercial animation production for entertainment. Check the terms for the exact version and any required body models or checkpoints before use. See the [model trial guide](skills/conceptual-smooth-rigging/references/model-trials.md).
+
 Run this in your animation project with Node.js 22.20+ and Git installed. No GitHub sign-in is required.
 
 ```bash

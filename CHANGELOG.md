@@ -1,5 +1,9 @@
 # Changes
 
+## Licensing
+
+- Added the [MIT License](LICENSE) for original code, prompts and documentation and clarified the separate terms for models and media.
+
 ## Additional film
 
 - Added [the full study with an instrumental score](README.md#rigging-gallery) and a [separate checksum](docs/Warrior-Scored.sha256). The original silent exports remain available.
